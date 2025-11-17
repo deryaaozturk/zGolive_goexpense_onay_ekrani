@@ -1,0 +1,13 @@
+/* Enter your custom styles here */
+
+.noWrapTable .sapMColumnHeader .sapMText {
+  white-space: normal !important; /* Satıra geçebilir */
+  overflow: visible !important;
+  text-overflow: unset !important;
+  word-break: break-word !important; /* Geniş başlıkları alt satıra kır */
+}
+ .noWrapTable .sapMText {
+    white-space: nowrap !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+}

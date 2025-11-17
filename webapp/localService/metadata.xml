@@ -1,0 +1,1344 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="1.0" xmlns:edmx="http://schemas.microsoft.com/ado/2007/06/edmx" xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:sap="http://www.sap.com/Protocols/SAPData">
+    <edmx:DataServices m:DataServiceVersion="2.0">
+        <Schema Namespace="ZFI_GO_EXPENSE_SRV" xml:lang="tr" sap:schema-version="1" xmlns="http://schemas.microsoft.com/ado/2008/09/edm">
+            <EntityType Name="BakimliTablolar" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="IUlke" Type="Edm.String" Nullable="false" MaxLength="3" sap:unicode="false" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EtBelgeTuru" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EtOdemeSekli" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EtMasrafTuru" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EtSeyahatTuru" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EtUlasimTuru" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EtAktiviteTuru" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EtMasrafHesap" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EtLimitBakim" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EtParaBirimi" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EtOdemeTuru" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EtKonaklama" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EtSaticiKodu" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EtIller" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EtKdv" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EtIcsiparis" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EtMusterino" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EtHavalimanı" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EtUlke" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EtMaksMasrafSatiri" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EtPlaka" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <NavigationProperty Name="BTMaksMasrafSatiriSet" Relationship="ZFI_GO_EXPENSE_SRV.AscBTMaksMasrafSatiri" FromRole="FromRole_AscBTMaksMasrafSatiri" ToRole="ToRole_AscBTMaksMasrafSatiri"/>
+                <NavigationProperty Name="BTHavalimaniSet" Relationship="ZFI_GO_EXPENSE_SRV.AscBTHavalimani" FromRole="FromRole_AscBTHavalimani" ToRole="ToRole_AscBTHavalimani"/>
+                <NavigationProperty Name="BTAktiviteTuruSet" Relationship="ZFI_GO_EXPENSE_SRV.AscBTAktiviteTuru" FromRole="FromRole_AscBTAktiviteTuru" ToRole="ToRole_AscBTAktiviteTuru"/>
+                <NavigationProperty Name="BTBelgeTuruSet" Relationship="ZFI_GO_EXPENSE_SRV.AscBTBelgeTuru" FromRole="FromRole_AscBTBelgeTuru" ToRole="ToRole_AscBTBelgeTuru"/>
+                <NavigationProperty Name="BTUlkeSet" Relationship="ZFI_GO_EXPENSE_SRV.AscBTUlke" FromRole="FromRole_AscBTUlke" ToRole="ToRole_AscBTUlke"/>
+                <NavigationProperty Name="BTIllerSet" Relationship="ZFI_GO_EXPENSE_SRV.AscBTIller" FromRole="FromRole_AscBTIller" ToRole="ToRole_AscBTIller"/>
+                <NavigationProperty Name="BTKdvSet" Relationship="ZFI_GO_EXPENSE_SRV.AscBTKdv" FromRole="FromRole_AscBTKdv" ToRole="ToRole_AscBTKdv"/>
+                <NavigationProperty Name="BTKonaklamaSet" Relationship="ZFI_GO_EXPENSE_SRV.AscBTKonaklama" FromRole="FromRole_AscBTKonaklama" ToRole="ToRole_AscBTKonaklama"/>
+                <NavigationProperty Name="BTMusterinoSet" Relationship="ZFI_GO_EXPENSE_SRV.AscBTMusterino" FromRole="FromRole_AscBTMusterino" ToRole="ToRole_AscBTMusterino"/>
+                <NavigationProperty Name="BTLimitBakimSet" Relationship="ZFI_GO_EXPENSE_SRV.AscBTLimitBakim" FromRole="FromRole_AscBTLimitBakim" ToRole="ToRole_AscBTLimitBakim"/>
+                <NavigationProperty Name="BTMasrafHesapSet" Relationship="ZFI_GO_EXPENSE_SRV.AscBTMasrafHesap" FromRole="FromRole_AscBTMasrafHesap" ToRole="ToRole_AscBTMasrafHesap"/>
+                <NavigationProperty Name="BTMasrafTuruSet" Relationship="ZFI_GO_EXPENSE_SRV.AscBTMasrafTuru" FromRole="FromRole_AscBTMasrafTuru" ToRole="ToRole_AscBTMasrafTuru"/>
+                <NavigationProperty Name="BTPlakaSet" Relationship="ZFI_GO_EXPENSE_SRV.AscBTPlaka" FromRole="FromRole_AscBTPlaka" ToRole="ToRole_AscBTPlaka"/>
+                <NavigationProperty Name="BTOdemeSekliSet" Relationship="ZFI_GO_EXPENSE_SRV.AscBTOdemeSekli" FromRole="FromRole_AscBTOdemeSekli" ToRole="ToRole_AscBTOdemeSekli"/>
+                <NavigationProperty Name="BTOdemeTuruSet" Relationship="ZFI_GO_EXPENSE_SRV.AscBTOdemeTuru" FromRole="FromRole_AscBTOdemeTuru" ToRole="ToRole_AscBTOdemeTuru"/>
+                <NavigationProperty Name="BTParaBirimiSet" Relationship="ZFI_GO_EXPENSE_SRV.AscBTParaBirimi" FromRole="FromRole_AscBTParaBirimi" ToRole="ToRole_AscBTParaBirimi"/>
+                <NavigationProperty Name="BTIcsiparisSet" Relationship="ZFI_GO_EXPENSE_SRV.AscBTIcsiparis" FromRole="FromRole_AscBTIcsiparis" ToRole="ToRole_AscBTIcsiparis"/>
+                <NavigationProperty Name="BTSaticiKoduSet" Relationship="ZFI_GO_EXPENSE_SRV.AscBTSaticiKodu" FromRole="FromRole_AscBTSaticiKodu" ToRole="ToRole_AscBTSaticiKodu"/>
+                <NavigationProperty Name="BTSeyahatTuruSet" Relationship="ZFI_GO_EXPENSE_SRV.AscBTSeyahatTuru" FromRole="FromRole_AscBTSeyahatTuru" ToRole="ToRole_AscBTSeyahatTuru"/>
+                <NavigationProperty Name="BTUlasimTuruSet" Relationship="ZFI_GO_EXPENSE_SRV.AscBTUlasimTuru" FromRole="FromRole_AscBTUlasimTuru" ToRole="ToRole_AscBTUlasimTuru"/>
+            </EntityType>
+            <EntityType Name="BTBelgeTuru" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="BelgeTur" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Belge Türü" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Tanim" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="Tanım" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="MuhasebeBelgeTuru" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Belge türü" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Tc" Type="Edm.Boolean" Nullable="false" sap:unicode="false" sap:label="Tc" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Vkn" Type="Edm.Boolean" Nullable="false" sap:unicode="false" sap:label="Vkn" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="BTOdemeSekli" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="OdemeSekli" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Ödeme şekli" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Tanim" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="Tanım" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="BTMasrafTuru" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="MasrafTuru" Type="Edm.String" Nullable="false" MaxLength="3" sap:unicode="false" sap:label="Masraf Türü" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Tanim" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="Tanım" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="HesapKodu" Type="Edm.String" Nullable="false" MaxLength="7" sap:unicode="false" sap:label="Hesap Kodu" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="KisiIliskili" Type="Edm.Boolean" Nullable="false" sap:unicode="false" sap:label="Kişi ilişkili" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="BTSeyahatTuru" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="SeyahatTuru" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Seyahat türü" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Tanim" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="Tanım" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="BTUlasimTuru" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="UlasimTuru" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Ulaşım Türü" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Tanim" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="Tanım" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Limit" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Limit Zorunluluk" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="PlakaBilgi" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Plaka Bilgi Zorunlul" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="KendineTahsisli" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Kendine Tahsisli mi?" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="BTAktiviteTuru" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="AktiviteTuru" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Aktivite türü" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Tanim" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="Tanım" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="BTMasrafHesap" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="MasrafYeri" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Masraf yeri" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Hkont3" Type="Edm.String" Nullable="false" MaxLength="3" sap:unicode="false" sap:label="Ana Hesap" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="BTLimitBakim" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="MasrafTuru" Type="Edm.String" Nullable="false" MaxLength="3" sap:unicode="false" sap:label="Masraf Türü" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Tanim" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="Tanım" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Limit" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Limit" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="BTParaBirimi" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Waers" Type="Edm.String" Nullable="false" MaxLength="5" sap:unicode="false" sap:label="Para birimi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="BTOdemeTuru" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="OdemeTuru" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Ödeme Türü" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="OdemeTuruTanim" Type="Edm.String" Nullable="false" MaxLength="60" sap:unicode="false" sap:label="Kısa tanım" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="BTKonaklama" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Konaklama" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Konaklama" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="KonaklamaTanim" Type="Edm.String" Nullable="false" MaxLength="60" sap:unicode="false" sap:label="Kısa tanım" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="BTSaticiKodu" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Lifnr" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Satıcı" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Name1" Type="Edm.String" Nullable="false" MaxLength="35" sap:unicode="false" sap:label="Ad" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="BTIller" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Land1" Type="Edm.String" Nullable="false" MaxLength="3" sap:unicode="false" sap:label="Ülke/bölge" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Il" Type="Edm.String" Nullable="false" MaxLength="3" sap:unicode="false" sap:label="İl" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="IlTanim" Type="Edm.String" Nullable="false" MaxLength="20" sap:unicode="false" sap:label="Tanım" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="BTKdv" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="VergiGosterge" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="KDV göstergesi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="KdvOrani" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="KDV Oranı" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="AvansGiris" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="FormSahibi"/>
+                </Key>
+                <Property Name="FormSahibi" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Form Sahibi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="AvansTarihi" Type="Edm.String" Nullable="false" MaxLength="8" sap:unicode="false" sap:label="Avans Tarihi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="AvansTutari" Type="Edm.Decimal" Nullable="false" Precision="23" Scale="2" sap:unicode="false" sap:label="Avans Tutarı" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Aciklama" Type="Edm.String" Nullable="false" MaxLength="255" sap:unicode="false" sap:label="Açıklama" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ParaBirimi" Type="Edm.String" Nullable="false" MaxLength="5" sap:unicode="false" sap:label="Para birimi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EAvansid" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Avans id" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EMessageId" Type="Edm.String" Nullable="false" MaxLength="20" sap:unicode="false" sap:label="Message Class" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EMessageText" Type="Edm.String" Nullable="false" MaxLength="255" sap:unicode="false" sap:label="Char255" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EMessageType" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="İleti tipi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="SeyahatOrg" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EMessageId" Type="Edm.String" Nullable="false" MaxLength="20" sap:unicode="false" sap:label="Message Class" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EMessageText" Type="Edm.String" Nullable="false" MaxLength="255" sap:unicode="false" sap:label="Char255" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EMessageType" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="İleti tipi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <NavigationProperty Name="SeyahatOrgItemSet" Relationship="ZFI_GO_EXPENSE_SRV.AscSeyahatOrgItem" FromRole="FromRole_AscSeyahatOrgItem" ToRole="ToRole_AscSeyahatOrgItem"/>
+            </EntityType>
+            <EntityType Name="SeyahatOrgItem" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Seyid" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Seyahat Id" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="SatirNo" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Satır No" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="HizmetTutari" Type="Edm.Decimal" Nullable="false" Precision="23" Scale="2" sap:unicode="false" sap:label="Hizmet Tutarı" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="LimitDisi" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Limit Dışı" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="AnlasmaDisiKnklma" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Anlaşma Dışı Konakla" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="SeferSaati" Type="Edm.String" Nullable="false" MaxLength="6" sap:unicode="false" sap:label="Sefer Saati" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="SeferBilgi" Type="Edm.String" Nullable="false" MaxLength="255" sap:unicode="false" sap:label="Sefer Bilgisi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="OrgAciklama" Type="Edm.String" Nullable="false" MaxLength="255" sap:unicode="false" sap:label="Organizasyon Açıklam" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="BTIcsiparis" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="IcSiparis" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="İç Sipariş" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="IcSiparisTanim" Type="Edm.String" Nullable="false" MaxLength="255" sap:unicode="false" sap:label="İç Sipariş Tanım" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="AvansidGoruntule" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Avansid"/>
+                </Key>
+                <Property Name="Avansid" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Avans id" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Erdat" Type="Edm.String" Nullable="false" MaxLength="8" sap:unicode="false" sap:label="İşlem Tarihi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Uzeit" Type="Edm.String" Nullable="false" MaxLength="6" sap:unicode="false" sap:label="İşlem Saati" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EMessageId" Type="Edm.String" Nullable="false" MaxLength="20" sap:unicode="false" sap:label="İleti sınıfı" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EMessageText" Type="Edm.String" Nullable="false" MaxLength="255" sap:unicode="false" sap:label="Char255" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EMessageType" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="İleti tipi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="SeyahatTaml" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="ISeyid"/>
+                </Key>
+                <Property Name="ISeyid" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Seyahat Id" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="IGidisTarihi" Type="Edm.String" Nullable="false" MaxLength="8" sap:unicode="false" sap:label="Organizasyon Kişi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="IGidisSaati" Type="Edm.String" Nullable="false" MaxLength="6" sap:unicode="false" sap:label="Gidiş Saati" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="IDonusTarihi" Type="Edm.String" Nullable="false" MaxLength="8" sap:unicode="false" sap:label="Gerçekleşen Dönüş Ta" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="IDonusSaati" Type="Edm.String" Nullable="false" MaxLength="6" sap:unicode="false" sap:label="Dönüş Saati" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EMessageId" Type="Edm.String" Nullable="false" MaxLength="20" sap:unicode="false" sap:label="İleti sınıfı" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EMessageText" Type="Edm.String" Nullable="false" MaxLength="255" sap:unicode="false" sap:label="Char255" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EMessageType" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="İleti tipi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="MasrafidGoruntule" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Masrafid"/>
+                </Key>
+                <Property Name="IAvansid" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Avans id" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ISeyid" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Seyahat Id" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EMessageId" Type="Edm.String" Nullable="false" MaxLength="20" sap:unicode="false" sap:label="İleti sınıfı" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EMessageText" Type="Edm.String" Nullable="false" MaxLength="255" sap:unicode="false" sap:label="Char255" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EMessageType" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="İleti tipi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Masrafid" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Masraf id" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Erdat" Type="Edm.String" Nullable="false" MaxLength="8" sap:unicode="false" sap:label="İşlem Tarihi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Uzeit" Type="Edm.String" Nullable="false" MaxLength="6" sap:unicode="false" sap:label="İşlem Saati" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Statu" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Statü" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="Listeleme" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="IAvansid" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Avans id" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="IDateEnd" Type="Edm.String" Nullable="false" MaxLength="8" sap:unicode="false" sap:label="İşlem Tarihi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="IDateStart" Type="Edm.String" Nullable="false" MaxLength="8" sap:unicode="false" sap:label="İşlem Tarihi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="IMasrafid" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Masraf id" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="IOnay" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Karakter 1" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="IScreen" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Karakter 1" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ISeyid" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Seyahat Id" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EMessageId" Type="Edm.String" Nullable="false" MaxLength="20" sap:unicode="false" sap:label="İleti sınıfı" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EMessageText" Type="Edm.String" Nullable="false" MaxLength="255" sap:unicode="false" sap:label="Char255" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EMessageType" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="İleti tipi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <NavigationProperty Name="ListelemeAvansSet" Relationship="ZFI_GO_EXPENSE_SRV.AscListelemeAvans" FromRole="FromRole_AscListelemeAvans" ToRole="ToRole_AscListelemeAvans"/>
+                <NavigationProperty Name="ListelemeMasrafSet" Relationship="ZFI_GO_EXPENSE_SRV.AscListelemeMasraf" FromRole="FromRole_AscListelemeMasraf" ToRole="ToRole_AscListelemeMasraf"/>
+                <NavigationProperty Name="ListelemeMasrafKalemSet" Relationship="ZFI_GO_EXPENSE_SRV.AscListelemeMasrafKalem" FromRole="FromRole_AscListelemeMasrafKalem" ToRole="ToRole_AscListelemeMasrafKalem"/>
+                <NavigationProperty Name="ListelemeSeySet" Relationship="ZFI_GO_EXPENSE_SRV.AscListelemeSey" FromRole="FromRole_AscListelemeSey" ToRole="ToRole_AscListelemeSey"/>
+                <NavigationProperty Name="ListelemeSeyKalemSet" Relationship="ZFI_GO_EXPENSE_SRV.AscListelemeSeyKalem" FromRole="FromRole_AscListelemeSeyKalem" ToRole="ToRole_AscListelemeSeyKalem"/>
+            </EntityType>
+            <EntityType Name="ListelemeSey" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Seyid" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Seyahat Id" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Erdat" Type="Edm.String" Nullable="false" MaxLength="8" sap:unicode="false" sap:label="İşlem Tarihi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="YurtBilgi" Type="Edm.String" Nullable="false" MaxLength="60" sap:unicode="false" sap:label="Kısa tanım" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Statu" Type="Edm.String" Nullable="false" MaxLength="60" sap:unicode="false" sap:label="Kısa tanım" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="MasrafStatu" Type="Edm.String" Nullable="false" MaxLength="60" sap:unicode="false" sap:label="Kısa tanım" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="RedNedeni" Type="Edm.String" Nullable="false" MaxLength="255" sap:unicode="false" sap:label="Red Nedeni" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Onayci" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Onaycı" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Kunnr" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Müşteri" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="FormSahibi" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Form Sahibi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="FormSahibiTanim" Type="Edm.String" Nullable="false" MaxLength="60" sap:unicode="false" sap:label="Kısa tanım" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="FormSahibiTaniticisi" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Müşteri No" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="FormSahibiTaniticisiAd" Type="Edm.String" Nullable="false" MaxLength="80" sap:unicode="false" sap:label="Tam ad" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="FormSahibiTaniticisiKullnc" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Kullanıcı adı" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="SeyahatTuru" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Seyahat türü" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="SeyahatTuruTanim" Type="Edm.String" Nullable="false" MaxLength="60" sap:unicode="false" sap:label="Kısa tanım" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="GuzergahBilgi" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Güzergah Tipi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="GuzergahBilgiTanim" Type="Edm.String" Nullable="false" MaxLength="60" sap:unicode="false" sap:label="Kısa tanım" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="HarcirahTutari" Type="Edm.Decimal" Nullable="false" Precision="23" Scale="2" sap:unicode="false" sap:label="Harcırah Tutarı" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="HarcirahParabirimi" Type="Edm.String" Nullable="false" MaxLength="5" sap:unicode="false" sap:label="Para Birimi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="AvansTutari" Type="Edm.Decimal" Nullable="false" Precision="23" Scale="2" sap:unicode="false" sap:label="Avans Tutarı" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="AvansParabirimi" Type="Edm.String" Nullable="false" MaxLength="5" sap:unicode="false" sap:label="Para birimi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="GidisTarihiGr" Type="Edm.String" Nullable="false" MaxLength="8" sap:unicode="false" sap:label="Gerçekleşen Gidiş Ta" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="DonusTarihiGr" Type="Edm.String" Nullable="false" MaxLength="8" sap:unicode="false" sap:label="Gerçekleşen Dönüş Ta" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="ListelemeSeyKalem" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Seyid" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Seyahat Id" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="SatirNo" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Satır No" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="GidisTarihi" Type="Edm.String" Nullable="false" MaxLength="8" sap:unicode="false" sap:label="Gidiş Tarihi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="DonusTarihi" Type="Edm.String" Nullable="false" MaxLength="8" sap:unicode="false" sap:label="Dönüş Tarihi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="CikisLokasyon" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="Çıkış Lokasyon" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="VarisLokasyon" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="Varış Lokasyon" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="UlasimTuru" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Ulaşım Türü" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="UlasimTuruTanim" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="Tanım" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Konaklama" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Konaklama" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="KonaklamaTanim" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="Tanım" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Limit" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Limit" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="AktiviteTuru" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Aktivite türü" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="AktiviteTuruTanim" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="Tanım" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="SilmeGostergesi" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Silme Göstergesi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="SilmeTarih" Type="Edm.String" Nullable="false" MaxLength="8" sap:unicode="false" sap:label="Silme Tarihi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="SilmeSaat" Type="Edm.String" Nullable="false" MaxLength="6" sap:unicode="false" sap:label="Silme Saati" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="PlakaBilgi" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Plaka Bilgisi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="OrgAciklama" Type="Edm.String" Nullable="false" MaxLength="255" sap:unicode="false" sap:label="Organizasyon Açıklam" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="OrgTarih" Type="Edm.String" Nullable="false" MaxLength="8" sap:unicode="false" sap:label="Organizasyon Tarihi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="OrgSaat" Type="Edm.String" Nullable="false" MaxLength="6" sap:unicode="false" sap:label="Organizasyon Saati" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="OrgKisi" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Organizasyon Kişi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Erdat" Type="Edm.String" Nullable="false" MaxLength="8" sap:unicode="false" sap:label="İşlem Tarihi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Uzeit" Type="Edm.String" Nullable="false" MaxLength="6" sap:unicode="false" sap:label="İşlem Saati" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="NameOrg1" Type="Edm.String" Nullable="false" MaxLength="40" sap:unicode="false" sap:label="Ad 1" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Taxnum" Type="Edm.String" Nullable="false" MaxLength="20" sap:unicode="false" sap:label="Vergi numarası" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Birthdt" Type="Edm.String" Nullable="false" MaxLength="8" sap:unicode="false" sap:label="Doğum tarihi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="SmtpAddr" Type="Edm.String" Nullable="false" MaxLength="241" sap:unicode="false" sap:label="E-posta adresi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="TelnrLong" Type="Edm.String" Nullable="false" MaxLength="30" sap:unicode="false" sap:label="Telefon no." sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Partner" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Muhatap" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="HizmetTutari" Type="Edm.Decimal" Nullable="false" Precision="23" Scale="2" sap:unicode="false" sap:label="Hizmet Tutarı" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="LimitDisi" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Limit Dışı" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="AnlasmaDisiKnklma" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Anlaşma Dışı Konakla" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="SeferSaati" Type="Edm.String" Nullable="false" MaxLength="6" sap:unicode="false" sap:label="Sefer Saati" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="SeferBilgi" Type="Edm.String" Nullable="false" MaxLength="255" sap:unicode="false" sap:label="Sefer Bilgisi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Aciklama" Type="Edm.String" Nullable="false" MaxLength="255" sap:unicode="false" sap:label="Açıklama" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Havalimani" Type="Edm.String" Nullable="false" MaxLength="255" sap:unicode="false" sap:label="Havalimanı" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="VizeUlke" Type="Edm.String" Nullable="false" MaxLength="3" sap:unicode="false" sap:label="Vize Talep Ed. Ülke" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="VizeSuresi" Type="Edm.String" Nullable="false" MaxLength="5" sap:unicode="false" sap:label="Vize Süresi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="VizeAciklama" Type="Edm.String" Nullable="false" MaxLength="255" sap:unicode="false" sap:label="Vize Açıklama" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="ListelemeAvans" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Avansid" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Avans id" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Erdat" Type="Edm.String" Nullable="false" MaxLength="8" sap:unicode="false" sap:label="İşlem Tarihi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Ernam" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Kullanıcının adı" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="AvansTutari" Type="Edm.Decimal" Nullable="false" Precision="23" Scale="2" sap:unicode="false" sap:label="Avans Tutarı" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="AvansTarihi" Type="Edm.String" Nullable="false" MaxLength="8" sap:unicode="false" sap:label="Avans Tarihi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="TalebiYapan" Type="Edm.String" Nullable="false" MaxLength="80" sap:unicode="false" sap:label="Talebi Yapan" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Statu" Type="Edm.String" Nullable="false" MaxLength="60" sap:unicode="false" sap:label="Kısa tanım" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="MasrafStatu" Type="Edm.String" Nullable="false" MaxLength="60" sap:unicode="false" sap:label="Kısa tanım" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="RedNedeni" Type="Edm.String" Nullable="false" MaxLength="255" sap:unicode="false" sap:label="Red Nedeni" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Onayci" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Onaycı" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="MasrafRedNedeni" Type="Edm.String" Nullable="false" MaxLength="255" sap:unicode="false" sap:label="Red nedeni" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ParaBirimi" Type="Edm.String" Nullable="false" MaxLength="5" sap:unicode="false" sap:label="Para birimi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Aciklama" Type="Edm.String" Nullable="false" MaxLength="255" sap:unicode="false" sap:label="Açıklama" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="KalanAvansTutari" Type="Edm.Decimal" Nullable="false" Precision="23" Scale="2" sap:unicode="false" sap:label="Avans Tutarı" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="DevredenAvansTutari" Type="Edm.Decimal" Nullable="false" Precision="23" Scale="2" sap:unicode="false" sap:label="Avans Tutarı" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="SonOnayTarihi" Type="Edm.String" Nullable="false" MaxLength="8" sap:unicode="false" sap:label="Tarih" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="OdemeYapildi" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Ödeme yapıldı mı?" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="MasrafToplamTutar" Type="Edm.Decimal" Nullable="false" Precision="23" Scale="2" sap:unicode="false" sap:label="Toplam Tutar" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="ListelemeMasraf" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Masrafid" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Masraf id" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Erdat" Type="Edm.String" Nullable="false" MaxLength="8" sap:unicode="false" sap:label="İşlem Tarihi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ToplamTutar" Type="Edm.Decimal" Nullable="false" Precision="23" Scale="2" sap:unicode="false" sap:label="Toplam Tutar" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ParaBirimi" Type="Edm.String" Nullable="false" MaxLength="5" sap:unicode="false" sap:label="Para birim" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Statu" Type="Edm.String" Nullable="false" MaxLength="60" sap:unicode="false" sap:label="Kısa tanım" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="RedNedeni" Type="Edm.String" Nullable="false" MaxLength="255" sap:unicode="false" sap:label="Red Nedeni" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Onayci" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Onaycı" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Avansid" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Avans id" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="StatuKodu" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Statü" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Seyid" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Seyahat Id" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Kunnr" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Müşteri No" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Ernam" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Kullanıcının adı" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="ListelemeMasrafKalem" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Masrafid" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Masraf id" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="SatirNo" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Satır No" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Seyid" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Seyahat Id" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Avansid" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Avans id" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="BelgeTur" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Belge Türü" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="BelgeTurTanim" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="Tanım" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Bldat" Type="Edm.String" Nullable="false" MaxLength="8" sap:unicode="false" sap:label="Belge Tarihi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Belgeno" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="Belge no" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="MasrafSaat" Type="Edm.String" Nullable="false" MaxLength="6" sap:unicode="false" sap:label="Masraf Saati" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Vknno" Type="Edm.String" Nullable="false" MaxLength="20" sap:unicode="false" sap:label="TC/VKN" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="OdemeSekli" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Ödeme şekli" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="OdemeSekliTanim" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="Tanım" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Tutar" Type="Edm.Decimal" Nullable="false" Precision="23" Scale="2" sap:unicode="false" sap:label="Masraf Tutarı" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Parabirimi" Type="Edm.String" Nullable="false" MaxLength="5" sap:unicode="false" sap:label="Para Birimi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Kurbilgi" Type="Edm.Decimal" Nullable="false" Precision="9" Scale="5" sap:unicode="false" sap:label="Kur Bilgisi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="VergiGosterge" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="KDV göstergesi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="KdvTutar" Type="Edm.Decimal" Nullable="false" Precision="23" Scale="2" sap:unicode="false" sap:label="KDV Tutarı" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="OdenecekTutar" Type="Edm.Decimal" Nullable="false" Precision="23" Scale="2" sap:unicode="false" sap:label="Ödenecek Tutar" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="AdSoyad" Type="Edm.String" Nullable="false" MaxLength="35" sap:unicode="false" sap:label="Ad Soyad" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="IlBilgisi" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="İl Bilgisi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="VergiDairesi" Type="Edm.String" Nullable="false" MaxLength="20" sap:unicode="false" sap:label="Vergi Dairesi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="MasrafSahibi" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Masraf Sahibi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="MasrafYeri" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Masraf Yeri" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="MasrafTuru" Type="Edm.String" Nullable="false" MaxLength="3" sap:unicode="false" sap:label="Masraf Türü" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="MasrafTuruTanim" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="Tanım" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="IcSiparis" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="İç Sipariş" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="IcSiparisTanim" Type="Edm.String" Nullable="false" MaxLength="255" sap:unicode="false" sap:label="İç Sipariş Tanım" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Aciklama" Type="Edm.String" Nullable="false" MaxLength="255" sap:unicode="false" sap:label="Açıklama" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="OdemeTuru" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Ödeme Türü" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="OdemeTuruTanim" Type="Edm.String" Nullable="false" MaxLength="60" sap:unicode="false" sap:label="Kısa tanım" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="SaticiKodu" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Satıcı" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="KisiSayisi" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Kişi Sayısı" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="GiderHesabi" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Ana hesap" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="MuhasebeBelgeNo" Type="Edm.String" Nullable="false" MaxLength="20" sap:unicode="false" sap:label="Muhasebe Belge No" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="MuhasebeDurum" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Muhasebe Durum" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="KunnrUse" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Son Kunnr" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Statu" Type="Edm.String" Nullable="false" MaxLength="60" sap:unicode="false" sap:label="Kısa tanım" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="MasrafSahibiAdi" Type="Edm.String" Nullable="false" MaxLength="40" sap:unicode="false" sap:label="Masraf Sahibi Adı" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="OdenecekTutarLimiti" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EMessageId" Type="Edm.String" Nullable="false" MaxLength="20" sap:unicode="false" sap:label="Message Class" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EMessageText" Type="Edm.String" Nullable="false" MaxLength="255" sap:unicode="false" sap:label="Char255" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EMessageType" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="İleti tipi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <NavigationProperty Name="OdenecekTutarLimitiItemSet" Relationship="ZFI_GO_EXPENSE_SRV.AscOdenecekTutarLimitiItem" FromRole="FromRole_AscOdenecekTutarLimitiItem" ToRole="ToRole_AscOdenecekTutarLimitiItem"/>
+            </EntityType>
+            <EntityType Name="OdenecekTutarLimitiItem" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="SatirNo" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Satır No" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Tutar" Type="Edm.Decimal" Nullable="false" Precision="23" Scale="2" sap:unicode="false" sap:label="Masraf Tutarı" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="OdenecekTutar" Type="Edm.Decimal" Nullable="false" Precision="23" Scale="2" sap:unicode="false" sap:label="Ödenecek Tutar" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="KisiSayisi" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Kişi Sayısı" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Bldat" Type="Edm.String" Nullable="false" MaxLength="8" sap:unicode="false" sap:label="Belge Tarihi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="MasrafTuru" Type="Edm.String" Nullable="false" MaxLength="3" sap:unicode="false" sap:label="Masraf Türü" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Parabirimi" Type="Edm.String" Nullable="false" MaxLength="5" sap:unicode="false" sap:label="Para Birimi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="KunnrUse" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Son Kunnr" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="BTPlaka" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Plaka" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Sipariş" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="OnayBekleyen" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="IBname" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Kullanıcı" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EMessageId" Type="Edm.String" Nullable="false" MaxLength="20" sap:unicode="false" sap:label="İleti sınıfı" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EMessageText" Type="Edm.String" Nullable="false" MaxLength="255" sap:unicode="false" sap:label="Char255" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EMessageType" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="İleti tipi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <NavigationProperty Name="OnayBekleyenListSet" Relationship="ZFI_GO_EXPENSE_SRV.AscOnayBekleyenList" FromRole="FromRole_AscOnayBekleyenList" ToRole="ToRole_AscOnayBekleyenList"/>
+            </EntityType>
+            <EntityType Name="OnayBekleyenList" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Masrafid" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Masraf id" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Seyid" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Seyahat Id" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Belgeno" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="Belge no" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Bldat" Type="Edm.String" Nullable="false" MaxLength="8" sap:unicode="false" sap:label="Belge Tarihi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="MasrafSahibi" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Masraf Sahibi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="MasrafYeri" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Masraf Yeri" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Aciklama" Type="Edm.String" Nullable="false" MaxLength="255" sap:unicode="false" sap:label="Açıklama" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Ernam" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Kullanıcının adı" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="OnayGuncelle" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Bname"/>
+                </Key>
+                <Property Name="Bname" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Kullanıcı" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Masrafid" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Masraf id" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Seyid" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Seyahat Id" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Avansid" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Avans id" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Masrafyeri" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Masraf Yeri" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Durum" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="1. Onay Durumu" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="RedNedeni" Type="Edm.String" Nullable="false" MaxLength="255" sap:unicode="false" sap:label="Red nedeni" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EMessageId" Type="Edm.String" Nullable="false" MaxLength="20" sap:unicode="false" sap:label="İleti sınıfı" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EMessageText" Type="Edm.String" Nullable="false" MaxLength="255" sap:unicode="false" sap:label="Char255" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EMessageType" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="İleti tipi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="Dokuman" m:HasStream="true" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="IMasrafid"/>
+                </Key>
+                <Property Name="IMasrafid" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Masraf id" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Mimetype" Type="Edm.String" Nullable="false" MaxLength="100" sap:unicode="false" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EPdfData" Type="Edm.Binary" Nullable="false" sap:unicode="false" sap:label="Doküman" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="DokumanSeyahat" m:HasStream="true" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="ISeyid"/>
+                </Key>
+                <Property Name="ISeyid" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Seyahat id" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Mimetype" Type="Edm.String" Nullable="false" MaxLength="100" sap:unicode="false" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EPdfData" Type="Edm.Binary" Nullable="false" sap:unicode="false" sap:label="Doküman" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="MasrafDokumanFilename" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="IMasrafid" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Masraf id" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="IDokumanid" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Doküman id" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="IFilename" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Doküman ismi flag" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EMessageId" Type="Edm.String" Nullable="false" MaxLength="20" sap:unicode="false" sap:label="Message Class" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EMessageText" Type="Edm.String" Nullable="false" MaxLength="255" sap:unicode="false" sap:label="Char255" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EMessageType" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="İleti tipi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <NavigationProperty Name="MasrafDokumanFilenameExpSet" Relationship="ZFI_GO_EXPENSE_SRV.AscMasrafDokumanFilenameExp" FromRole="FromRole_AscMasrafDokumanFilenameExp" ToRole="ToRole_AscMasrafDokumanFilenameExp"/>
+            </EntityType>
+            <EntityType Name="MasrafDokumanFilenameExp" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Dokumanid" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Doküman id" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Filename" Type="Edm.String" Nullable="false" MaxLength="255" sap:unicode="false" sap:label="Doküman Adı" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="MasrafKalemDokuman" m:HasStream="true" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="IMasrafid"/>
+                    <PropertyRef Name="IDokumanid"/>
+                </Key>
+                <Property Name="IMasrafid" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Masraf id" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="IDokumanid" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Doküman id" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Mimetype" Type="Edm.String" Nullable="false" MaxLength="100" sap:unicode="false" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EFile" Type="Edm.Binary" Nullable="false" sap:unicode="false" sap:label="Doküman" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="SeyahatGiris" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="IAction" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Karakter 1" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Seyid" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Seyahat Id" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Kunnr" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Müşteri No" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="FormSahibi" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Form Sahibi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="FormSahibiTaniticisi" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Satıcı" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="SeyahatTuru" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Seyahat türü" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="YurtBilgi" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Yurtiçi/Yurtdışı" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="GuzergahBilgi" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Güzergah Tipi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="AvansTutari" Type="Edm.Decimal" Nullable="false" Precision="23" Scale="2" sap:unicode="false" sap:label="Avans Tutarı" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="AvansParabirimi" Type="Edm.String" Nullable="false" MaxLength="5" sap:unicode="false" sap:label="Para birimi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false" sap:semantics="currency-code"/>
+                <Property Name="EMessageId" Type="Edm.String" Nullable="false" MaxLength="20" sap:unicode="false" sap:label="İleti sınıfı" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EMessageText" Type="Edm.String" Nullable="false" MaxLength="255" sap:unicode="false" sap:label="Char255" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EMessageType" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="İleti tipi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ESeyid" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Seyahat Id" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <NavigationProperty Name="SeyahatGirisItemSet" Relationship="ZFI_GO_EXPENSE_SRV.AscSeyahatGirisItem" FromRole="FromRole_AscSeyahatGirisItem" ToRole="ToRole_AscSeyahatGirisItem"/>
+            </EntityType>
+            <EntityType Name="SeyahatGirisItem" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Seyid" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Seyahat Id" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="SatirNo" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Satır No" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="GidisTarihi" Type="Edm.String" Nullable="false" MaxLength="8" sap:unicode="false" sap:label="Gidiş Tarihi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="DonusTarihi" Type="Edm.String" Nullable="false" MaxLength="8" sap:unicode="false" sap:label="Dönüş Tarihi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="CikisLokasyon" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="Çıkış Lokasyon" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="VarisLokasyon" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="Varış Lokasyon" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="UlasimTuru" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Ulaşım Türü" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Konaklama" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Konaklama" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Limit" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Limit" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="AktiviteTuru" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Aktivite türü" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="PlakaBilgi" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Plaka Bilgisi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Aciklama" Type="Edm.String" Nullable="false" MaxLength="255" sap:unicode="false" sap:label="Açıklama" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Havalimani" Type="Edm.String" Nullable="false" MaxLength="255" sap:unicode="false" sap:label="Havalimanı" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="VizeUlke" Type="Edm.String" Nullable="false" MaxLength="3" sap:unicode="false" sap:label="Vize Talep Ed. Ülke" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="VizeSuresi" Type="Edm.String" Nullable="false" MaxLength="5" sap:unicode="false" sap:label="Vize Süresi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="VizeAciklama" Type="Edm.String" Nullable="false" MaxLength="255" sap:unicode="false" sap:label="Vize Açıklama" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="SilmeGostergesi" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Silme Göstergesi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="MasrafGiris" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Kunnr" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Satıcı" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Seyid" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Seyahat Id" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Avansid" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Avans id" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EskiMasrafid" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Eski Masraf id" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EMasrafid" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Masraf id" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EMessageId" Type="Edm.String" Nullable="false" MaxLength="20" sap:unicode="false" sap:label="Message Class" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EMessageText" Type="Edm.String" Nullable="false" MaxLength="255" sap:unicode="false" sap:label="Char255" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EMessageType" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="İleti tipi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <NavigationProperty Name="MasrafGirisItemSet" Relationship="ZFI_GO_EXPENSE_SRV.AscMasrafGirisItem" FromRole="FromRole_AscMasrafGirisItem" ToRole="ToRole_AscMasrafGirisItem"/>
+                <NavigationProperty Name="MasrafGirisDokumanSet" Relationship="ZFI_GO_EXPENSE_SRV.AscMasrafGirisDokuman" FromRole="FromRole_AscMasrafGirisDokuman" ToRole="ToRole_AscMasrafGirisDokuman"/>
+            </EntityType>
+            <EntityType Name="MasrafGirisItem" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="SatirNo" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Satır No" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="BelgeTur" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Belge Türü" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Bldat" Type="Edm.String" Nullable="false" MaxLength="8" sap:unicode="false" sap:label="Belge Tarihi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Belgeno" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="Belge no" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="MasrafSaat" Type="Edm.String" Nullable="false" MaxLength="6" sap:unicode="false" sap:label="Masraf Saati" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Vknno" Type="Edm.String" Nullable="false" MaxLength="20" sap:unicode="false" sap:label="TC/VKN" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="OdemeSekli" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Ödeme şekli" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Tutar" Type="Edm.Decimal" Nullable="false" Precision="23" Scale="2" sap:unicode="false" sap:label="Masraf Tutarı" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Parabirimi" Type="Edm.String" Nullable="false" MaxLength="5" sap:unicode="false" sap:label="Para Birimi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Kurbilgi" Type="Edm.Decimal" Nullable="false" Precision="9" Scale="5" sap:unicode="false" sap:label="Kur Bilgisi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="VergiGosterge" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="KDV göstergesi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="KdvTutar" Type="Edm.Decimal" Nullable="false" Precision="23" Scale="2" sap:unicode="false" sap:label="KDV Tutarı" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="OdenecekTutar" Type="Edm.Decimal" Nullable="false" Precision="23" Scale="2" sap:unicode="false" sap:label="Ödenecek Tutar" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="AdSoyad" Type="Edm.String" Nullable="false" MaxLength="35" sap:unicode="false" sap:label="Ad Soyad" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="IlBilgisi" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="İl Bilgisi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="VergiDairesi" Type="Edm.String" Nullable="false" MaxLength="20" sap:unicode="false" sap:label="Vergi Dairesi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="MasrafSahibi" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Masraf Sahibi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="MasrafYeri" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Masraf Yeri" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="MasrafTuru" Type="Edm.String" Nullable="false" MaxLength="3" sap:unicode="false" sap:label="Masraf Türü" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="IcSiparis" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="İç Siparis" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="IcSiparisTanim" Type="Edm.String" Nullable="false" MaxLength="255" sap:unicode="false" sap:label="İç SiparisTanım" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Aciklama" Type="Edm.String" Nullable="false" MaxLength="255" sap:unicode="false" sap:label="Açıklama" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="OdemeTuru" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Ödeme Türü" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="SaticiKodu" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Satıcı" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="KisiSayisi" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Kişi Sayısı" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="KunnrUse" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Son Kunnr" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="MasrafGirisDokuman" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Dosya" Type="Edm.String" Nullable="false" sap:unicode="false" sap:label="Masraf Dosyası" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Filename" Type="Edm.String" Nullable="false" MaxLength="255" sap:unicode="false" sap:label="Dosya adı" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Filetype" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Karakter alanı uzunluğu 10" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="SeyidGoruntule" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Seyid"/>
+                </Key>
+                <Property Name="IScreen" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Screen" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EMessageId" Type="Edm.String" Nullable="false" MaxLength="20" sap:unicode="false" sap:label="Message Class" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EMessageText" Type="Edm.String" Nullable="false" MaxLength="255" sap:unicode="false" sap:label="Char255" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EMessageType" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="İleti tipi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Seyid" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Seyahat Id" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Erdat" Type="Edm.String" Nullable="false" MaxLength="8" sap:unicode="false" sap:label="İşlem Tarihi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Uzeit" Type="Edm.String" Nullable="false" MaxLength="6" sap:unicode="false" sap:label="İşlem Saati" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Statu" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Statü" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Ernam" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Kullanıcı" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Name" Type="Edm.String" Nullable="false" MaxLength="80" sap:unicode="false" sap:label="Ad-Soyad" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="BTMusterino" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Kunnr" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Müşteri" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Name1" Type="Edm.String" Nullable="false" MaxLength="35" sap:unicode="false" sap:label="Ad" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="KullaniciBilgi" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="IBname" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Kullanıcı" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="NameOrg1" Type="Edm.String" Nullable="false" MaxLength="40" sap:unicode="false" sap:label="Ad 1" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Taxnum" Type="Edm.String" Nullable="false" MaxLength="20" sap:unicode="false" sap:label="Vergi numarası" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Birthdt" Type="Edm.DateTime" Nullable="false" Precision="7" sap:unicode="false" sap:label="Doğum tarihi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="SmtpAddr" Type="Edm.String" Nullable="false" MaxLength="241" sap:unicode="false" sap:label="E-posta adresi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="TelnrLong" Type="Edm.String" Nullable="false" MaxLength="30" sap:unicode="false" sap:label="Telefon no." sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Partner" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Muhatap" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="IcSiparis" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="İç Sipariş" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="IcSiparisTanim" Type="Edm.String" Nullable="false" MaxLength="255" sap:unicode="false" sap:label="İç Sipariş Tanım" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="MasrafYeri" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Masraf Yeri" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Plaka" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Sipariş" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="MasrafYeriTanim" Type="Edm.String" Nullable="false" MaxLength="20" sap:unicode="false" sap:label="Tanım" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EMessageId" Type="Edm.String" Nullable="false" MaxLength="20" sap:unicode="false" sap:label="İleti sınıfı" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EMessageText" Type="Edm.String" Nullable="false" MaxLength="255" sap:unicode="false" sap:label="Char255" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EMessageType" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="İleti tipi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EUname" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Kullanıcı adı" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <NavigationProperty Name="KullaniciBilgiListSet" Relationship="ZFI_GO_EXPENSE_SRV.AscKullaniciBilgiList" FromRole="FromRole_AscKullaniciBilgiList" ToRole="ToRole_AscKullaniciBilgiList"/>
+            </EntityType>
+            <EntityType Name="KullaniciBilgiList" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Partner" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Muhatap" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="NameOrg1" Type="Edm.String" Nullable="false" MaxLength="80" sap:unicode="false" sap:label="Tam ad" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Bpext" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Kullanıcı adı" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="MasrafYeri" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Masraf Yeri" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="MasrafYeriTanim" Type="Edm.String" Nullable="false" MaxLength="20" sap:unicode="false" sap:label="Tanım" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="BTUlke" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Land1" Type="Edm.String" Nullable="false" MaxLength="3" sap:unicode="false" sap:label="Ülke/bölge" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Landx" Type="Edm.String" Nullable="false" MaxLength="15" sap:unicode="false" sap:label="Ülke/bölge" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="BTHavalimani" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="UlkeKodu" Type="Edm.String" Nullable="false" MaxLength="3" sap:unicode="false" sap:label="Ülke Kodu" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="IlKodu" Type="Edm.String" Nullable="false" MaxLength="3" sap:unicode="false" sap:label="İl Kodu" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="HavalimaniKodu" Type="Edm.String" Nullable="false" MaxLength="3" sap:unicode="false" sap:label="Havalimanı Kodu" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Ulke" Type="Edm.String" Nullable="false" MaxLength="15" sap:unicode="false" sap:label="Ülke" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Il" Type="Edm.String" Nullable="false" MaxLength="20" sap:unicode="false" sap:label="İl" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Havalimani" Type="Edm.String" Nullable="false" MaxLength="100" sap:unicode="false" sap:label="Havalimanı" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Durum" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Tip" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="BTMaksMasrafSatiri" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Durum" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Tip" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="MaksSatirSayisi" Type="Edm.String" Nullable="false" MaxLength="3" sap:unicode="false" sap:label="Masraf Satırı Sayısı" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="KdvTutari" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="IParabirimi"/>
+                    <PropertyRef Name="ITutar"/>
+                    <PropertyRef Name="IVergiGosterge"/>
+                </Key>
+                <Property Name="IParabirimi" Type="Edm.String" Nullable="false" MaxLength="5" sap:unicode="false" sap:label="Para birim" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ITutar" Type="Edm.Decimal" Nullable="false" Precision="23" Scale="2" sap:unicode="false" sap:label="Masraf Tutarı" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="IVergiGosterge" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="KDV göstergesi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EKdvTutar" Type="Edm.Decimal" Nullable="false" Precision="23" Scale="2" sap:unicode="false" sap:label="KDV Tutarı" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EMessageId" Type="Edm.String" Nullable="false" MaxLength="20" sap:unicode="false" sap:label="İleti sınıfı" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EMessageText" Type="Edm.String" Nullable="false" MaxLength="255" sap:unicode="false" sap:label="Char255" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EMessageType" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="İleti tipi" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <Association Name="AscMasrafDokumanFilenameExp" sap:content-version="1">
+                <End Type="ZFI_GO_EXPENSE_SRV.MasrafDokumanFilename" Multiplicity="0..1" Role="FromRole_AscMasrafDokumanFilenameExp"/>
+                <End Type="ZFI_GO_EXPENSE_SRV.MasrafDokumanFilenameExp" Multiplicity="*" Role="ToRole_AscMasrafDokumanFilenameExp"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscMasrafDokumanFilenameExp">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscMasrafDokumanFilenameExp">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscKullaniciBilgiList" sap:content-version="1">
+                <End Type="ZFI_GO_EXPENSE_SRV.KullaniciBilgi" Multiplicity="0..1" Role="FromRole_AscKullaniciBilgiList"/>
+                <End Type="ZFI_GO_EXPENSE_SRV.KullaniciBilgiList" Multiplicity="*" Role="ToRole_AscKullaniciBilgiList"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscKullaniciBilgiList">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscKullaniciBilgiList">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscOnayBekleyenList" sap:content-version="1">
+                <End Type="ZFI_GO_EXPENSE_SRV.OnayBekleyen" Multiplicity="0..1" Role="FromRole_AscOnayBekleyenList"/>
+                <End Type="ZFI_GO_EXPENSE_SRV.OnayBekleyenList" Multiplicity="*" Role="ToRole_AscOnayBekleyenList"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscOnayBekleyenList">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscOnayBekleyenList">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscSeyahatOrgItem" sap:content-version="1">
+                <End Type="ZFI_GO_EXPENSE_SRV.SeyahatOrg" Multiplicity="0..1" Role="FromRole_AscSeyahatOrgItem"/>
+                <End Type="ZFI_GO_EXPENSE_SRV.SeyahatOrgItem" Multiplicity="*" Role="ToRole_AscSeyahatOrgItem"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscSeyahatOrgItem">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscSeyahatOrgItem">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscBTBelgeTuru" sap:content-version="1">
+                <End Type="ZFI_GO_EXPENSE_SRV.BakimliTablolar" Multiplicity="0..1" Role="FromRole_AscBTBelgeTuru"/>
+                <End Type="ZFI_GO_EXPENSE_SRV.BTBelgeTuru" Multiplicity="*" Role="ToRole_AscBTBelgeTuru"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscBTBelgeTuru">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscBTBelgeTuru">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscBTIller" sap:content-version="1">
+                <End Type="ZFI_GO_EXPENSE_SRV.BakimliTablolar" Multiplicity="0..1" Role="FromRole_AscBTIller"/>
+                <End Type="ZFI_GO_EXPENSE_SRV.BTIller" Multiplicity="*" Role="ToRole_AscBTIller"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscBTIller">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscBTIller">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscBTKdv" sap:content-version="1">
+                <End Type="ZFI_GO_EXPENSE_SRV.BakimliTablolar" Multiplicity="0..1" Role="FromRole_AscBTKdv"/>
+                <End Type="ZFI_GO_EXPENSE_SRV.BTKdv" Multiplicity="*" Role="ToRole_AscBTKdv"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscBTKdv">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscBTKdv">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscBTKonaklama" sap:content-version="1">
+                <End Type="ZFI_GO_EXPENSE_SRV.BakimliTablolar" Multiplicity="0..1" Role="FromRole_AscBTKonaklama"/>
+                <End Type="ZFI_GO_EXPENSE_SRV.BTKonaklama" Multiplicity="*" Role="ToRole_AscBTKonaklama"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscBTKonaklama">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscBTKonaklama">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscBTLimitBakim" sap:content-version="1">
+                <End Type="ZFI_GO_EXPENSE_SRV.BakimliTablolar" Multiplicity="0..1" Role="FromRole_AscBTLimitBakim"/>
+                <End Type="ZFI_GO_EXPENSE_SRV.BTLimitBakim" Multiplicity="*" Role="ToRole_AscBTLimitBakim"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscBTLimitBakim">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscBTLimitBakim">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscBTMasrafHesap" sap:content-version="1">
+                <End Type="ZFI_GO_EXPENSE_SRV.BakimliTablolar" Multiplicity="0..1" Role="FromRole_AscBTMasrafHesap"/>
+                <End Type="ZFI_GO_EXPENSE_SRV.BTMasrafHesap" Multiplicity="*" Role="ToRole_AscBTMasrafHesap"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscBTMasrafHesap">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscBTMasrafHesap">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscBTMasrafTuru" sap:content-version="1">
+                <End Type="ZFI_GO_EXPENSE_SRV.BakimliTablolar" Multiplicity="0..1" Role="FromRole_AscBTMasrafTuru"/>
+                <End Type="ZFI_GO_EXPENSE_SRV.BTMasrafTuru" Multiplicity="*" Role="ToRole_AscBTMasrafTuru"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscBTMasrafTuru">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscBTMasrafTuru">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscBTOdemeSekli" sap:content-version="1">
+                <End Type="ZFI_GO_EXPENSE_SRV.BakimliTablolar" Multiplicity="0..1" Role="FromRole_AscBTOdemeSekli"/>
+                <End Type="ZFI_GO_EXPENSE_SRV.BTOdemeSekli" Multiplicity="*" Role="ToRole_AscBTOdemeSekli"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscBTOdemeSekli">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscBTOdemeSekli">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscBTOdemeTuru" sap:content-version="1">
+                <End Type="ZFI_GO_EXPENSE_SRV.BakimliTablolar" Multiplicity="0..1" Role="FromRole_AscBTOdemeTuru"/>
+                <End Type="ZFI_GO_EXPENSE_SRV.BTOdemeTuru" Multiplicity="*" Role="ToRole_AscBTOdemeTuru"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscBTOdemeTuru">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscBTOdemeTuru">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscBTParaBirimi" sap:content-version="1">
+                <End Type="ZFI_GO_EXPENSE_SRV.BakimliTablolar" Multiplicity="0..1" Role="FromRole_AscBTParaBirimi"/>
+                <End Type="ZFI_GO_EXPENSE_SRV.BTParaBirimi" Multiplicity="*" Role="ToRole_AscBTParaBirimi"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscBTParaBirimi">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscBTParaBirimi">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscBTSaticiKodu" sap:content-version="1">
+                <End Type="ZFI_GO_EXPENSE_SRV.BakimliTablolar" Multiplicity="0..1" Role="FromRole_AscBTSaticiKodu"/>
+                <End Type="ZFI_GO_EXPENSE_SRV.BTSaticiKodu" Multiplicity="*" Role="ToRole_AscBTSaticiKodu"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscBTSaticiKodu">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscBTSaticiKodu">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscBTSeyahatTuru" sap:content-version="1">
+                <End Type="ZFI_GO_EXPENSE_SRV.BakimliTablolar" Multiplicity="0..1" Role="FromRole_AscBTSeyahatTuru"/>
+                <End Type="ZFI_GO_EXPENSE_SRV.BTSeyahatTuru" Multiplicity="*" Role="ToRole_AscBTSeyahatTuru"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscBTSeyahatTuru">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscBTSeyahatTuru">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscBTUlasimTuru" sap:content-version="1">
+                <End Type="ZFI_GO_EXPENSE_SRV.BakimliTablolar" Multiplicity="0..1" Role="FromRole_AscBTUlasimTuru"/>
+                <End Type="ZFI_GO_EXPENSE_SRV.BTUlasimTuru" Multiplicity="*" Role="ToRole_AscBTUlasimTuru"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscBTUlasimTuru">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscBTUlasimTuru">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscBTIcsiparis" sap:content-version="1">
+                <End Type="ZFI_GO_EXPENSE_SRV.BakimliTablolar" Multiplicity="0..1" Role="FromRole_AscBTIcsiparis"/>
+                <End Type="ZFI_GO_EXPENSE_SRV.BTIcsiparis" Multiplicity="*" Role="ToRole_AscBTIcsiparis"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscBTIcsiparis">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscBTIcsiparis">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscBTPlaka" sap:content-version="1">
+                <End Type="ZFI_GO_EXPENSE_SRV.BakimliTablolar" Multiplicity="0..1" Role="FromRole_AscBTPlaka"/>
+                <End Type="ZFI_GO_EXPENSE_SRV.BTPlaka" Multiplicity="*" Role="ToRole_AscBTPlaka"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscBTPlaka">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscBTPlaka">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscBTMusterino" sap:content-version="1">
+                <End Type="ZFI_GO_EXPENSE_SRV.BakimliTablolar" Multiplicity="0..1" Role="FromRole_AscBTMusterino"/>
+                <End Type="ZFI_GO_EXPENSE_SRV.BTMusterino" Multiplicity="*" Role="ToRole_AscBTMusterino"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscBTMusterino">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscBTMusterino">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscBTUlke" sap:content-version="1">
+                <End Type="ZFI_GO_EXPENSE_SRV.BakimliTablolar" Multiplicity="0..1" Role="FromRole_AscBTUlke"/>
+                <End Type="ZFI_GO_EXPENSE_SRV.BTUlke" Multiplicity="*" Role="ToRole_AscBTUlke"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscBTUlke">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscBTUlke">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscBTHavalimani" sap:content-version="1">
+                <End Type="ZFI_GO_EXPENSE_SRV.BakimliTablolar" Multiplicity="0..1" Role="FromRole_AscBTHavalimani"/>
+                <End Type="ZFI_GO_EXPENSE_SRV.BTHavalimani" Multiplicity="*" Role="ToRole_AscBTHavalimani"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscBTHavalimani">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscBTHavalimani">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscBTMaksMasrafSatiri" sap:content-version="1">
+                <End Type="ZFI_GO_EXPENSE_SRV.BakimliTablolar" Multiplicity="0..1" Role="FromRole_AscBTMaksMasrafSatiri"/>
+                <End Type="ZFI_GO_EXPENSE_SRV.BTMaksMasrafSatiri" Multiplicity="*" Role="ToRole_AscBTMaksMasrafSatiri"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscBTMaksMasrafSatiri">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscBTMaksMasrafSatiri">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscBTAktiviteTuru" sap:content-version="1">
+                <End Type="ZFI_GO_EXPENSE_SRV.BakimliTablolar" Multiplicity="0..1" Role="FromRole_AscBTAktiviteTuru"/>
+                <End Type="ZFI_GO_EXPENSE_SRV.BTAktiviteTuru" Multiplicity="*" Role="ToRole_AscBTAktiviteTuru"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscBTAktiviteTuru">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscBTAktiviteTuru">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscSeyahatGirisItem" sap:content-version="1">
+                <End Type="ZFI_GO_EXPENSE_SRV.SeyahatGiris" Multiplicity="0..1" Role="FromRole_AscSeyahatGirisItem"/>
+                <End Type="ZFI_GO_EXPENSE_SRV.SeyahatGirisItem" Multiplicity="*" Role="ToRole_AscSeyahatGirisItem"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscSeyahatGirisItem">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscSeyahatGirisItem">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscOdenecekTutarLimitiItem" sap:content-version="1">
+                <End Type="ZFI_GO_EXPENSE_SRV.OdenecekTutarLimiti" Multiplicity="0..1" Role="FromRole_AscOdenecekTutarLimitiItem"/>
+                <End Type="ZFI_GO_EXPENSE_SRV.OdenecekTutarLimitiItem" Multiplicity="*" Role="ToRole_AscOdenecekTutarLimitiItem"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscOdenecekTutarLimitiItem">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscOdenecekTutarLimitiItem">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscMasrafGirisItem" sap:content-version="1">
+                <End Type="ZFI_GO_EXPENSE_SRV.MasrafGiris" Multiplicity="0..1" Role="FromRole_AscMasrafGirisItem"/>
+                <End Type="ZFI_GO_EXPENSE_SRV.MasrafGirisItem" Multiplicity="*" Role="ToRole_AscMasrafGirisItem"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscMasrafGirisItem">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscMasrafGirisItem">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscMasrafGirisDokuman" sap:content-version="1">
+                <End Type="ZFI_GO_EXPENSE_SRV.MasrafGiris" Multiplicity="0..1" Role="FromRole_AscMasrafGirisDokuman"/>
+                <End Type="ZFI_GO_EXPENSE_SRV.MasrafGirisDokuman" Multiplicity="*" Role="ToRole_AscMasrafGirisDokuman"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscMasrafGirisDokuman">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscMasrafGirisDokuman">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscListelemeAvans" sap:content-version="1">
+                <End Type="ZFI_GO_EXPENSE_SRV.Listeleme" Multiplicity="0..1" Role="FromRole_AscListelemeAvans"/>
+                <End Type="ZFI_GO_EXPENSE_SRV.ListelemeAvans" Multiplicity="*" Role="ToRole_AscListelemeAvans"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscListelemeAvans">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscListelemeAvans">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscListelemeMasraf" sap:content-version="1">
+                <End Type="ZFI_GO_EXPENSE_SRV.Listeleme" Multiplicity="0..1" Role="FromRole_AscListelemeMasraf"/>
+                <End Type="ZFI_GO_EXPENSE_SRV.ListelemeMasraf" Multiplicity="*" Role="ToRole_AscListelemeMasraf"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscListelemeMasraf">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscListelemeMasraf">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscListelemeMasrafKalem" sap:content-version="1">
+                <End Type="ZFI_GO_EXPENSE_SRV.Listeleme" Multiplicity="0..1" Role="FromRole_AscListelemeMasrafKalem"/>
+                <End Type="ZFI_GO_EXPENSE_SRV.ListelemeMasrafKalem" Multiplicity="*" Role="ToRole_AscListelemeMasrafKalem"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscListelemeMasrafKalem">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscListelemeMasrafKalem">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscListelemeSey" sap:content-version="1">
+                <End Type="ZFI_GO_EXPENSE_SRV.Listeleme" Multiplicity="0..1" Role="FromRole_AscListelemeSey"/>
+                <End Type="ZFI_GO_EXPENSE_SRV.ListelemeSey" Multiplicity="*" Role="ToRole_AscListelemeSey"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscListelemeSey">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscListelemeSey">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscListelemeSeyKalem" sap:content-version="1">
+                <End Type="ZFI_GO_EXPENSE_SRV.Listeleme" Multiplicity="0..1" Role="FromRole_AscListelemeSeyKalem"/>
+                <End Type="ZFI_GO_EXPENSE_SRV.ListelemeSeyKalem" Multiplicity="*" Role="ToRole_AscListelemeSeyKalem"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscListelemeSeyKalem">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscListelemeSeyKalem">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <EntityContainer Name="ZFI_GO_EXPENSE_SRV_Entities" m:IsDefaultEntityContainer="true" sap:supported-formats="atom json xlsx">
+                <EntitySet Name="BakimliTablolarSet" EntityType="ZFI_GO_EXPENSE_SRV.BakimliTablolar" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="BTBelgeTuruSet" EntityType="ZFI_GO_EXPENSE_SRV.BTBelgeTuru" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="BTOdemeSekliSet" EntityType="ZFI_GO_EXPENSE_SRV.BTOdemeSekli" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="BTMasrafTuruSet" EntityType="ZFI_GO_EXPENSE_SRV.BTMasrafTuru" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="BTSeyahatTuruSet" EntityType="ZFI_GO_EXPENSE_SRV.BTSeyahatTuru" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="BTUlasimTuruSet" EntityType="ZFI_GO_EXPENSE_SRV.BTUlasimTuru" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="BTAktiviteTuruSet" EntityType="ZFI_GO_EXPENSE_SRV.BTAktiviteTuru" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="BTMasrafHesapSet" EntityType="ZFI_GO_EXPENSE_SRV.BTMasrafHesap" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="BTLimitBakimSet" EntityType="ZFI_GO_EXPENSE_SRV.BTLimitBakim" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="BTParaBirimiSet" EntityType="ZFI_GO_EXPENSE_SRV.BTParaBirimi" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="BTOdemeTuruSet" EntityType="ZFI_GO_EXPENSE_SRV.BTOdemeTuru" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="BTKonaklamaSet" EntityType="ZFI_GO_EXPENSE_SRV.BTKonaklama" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="BTSaticiKoduSet" EntityType="ZFI_GO_EXPENSE_SRV.BTSaticiKodu" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="BTIllerSet" EntityType="ZFI_GO_EXPENSE_SRV.BTIller" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="BTKdvSet" EntityType="ZFI_GO_EXPENSE_SRV.BTKdv" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="AvansGirisSet" EntityType="ZFI_GO_EXPENSE_SRV.AvansGiris" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="SeyahatOrgSet" EntityType="ZFI_GO_EXPENSE_SRV.SeyahatOrg" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:addressable="false" sap:content-version="1"/>
+                <EntitySet Name="SeyahatOrgItemSet" EntityType="ZFI_GO_EXPENSE_SRV.SeyahatOrgItem" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="BTIcsiparisSet" EntityType="ZFI_GO_EXPENSE_SRV.BTIcsiparis" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="AvansidGoruntuleSet" EntityType="ZFI_GO_EXPENSE_SRV.AvansidGoruntule" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:addressable="false" sap:content-version="1"/>
+                <EntitySet Name="SeyahatTamlSet" EntityType="ZFI_GO_EXPENSE_SRV.SeyahatTaml" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:addressable="false" sap:content-version="1"/>
+                <EntitySet Name="MasrafidGoruntuleSet" EntityType="ZFI_GO_EXPENSE_SRV.MasrafidGoruntule" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="ListelemeSet" EntityType="ZFI_GO_EXPENSE_SRV.Listeleme" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:addressable="false" sap:content-version="1"/>
+                <EntitySet Name="ListelemeSeySet" EntityType="ZFI_GO_EXPENSE_SRV.ListelemeSey" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="ListelemeSeyKalemSet" EntityType="ZFI_GO_EXPENSE_SRV.ListelemeSeyKalem" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="ListelemeAvansSet" EntityType="ZFI_GO_EXPENSE_SRV.ListelemeAvans" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="ListelemeMasrafSet" EntityType="ZFI_GO_EXPENSE_SRV.ListelemeMasraf" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="ListelemeMasrafKalemSet" EntityType="ZFI_GO_EXPENSE_SRV.ListelemeMasrafKalem" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="OdenecekTutarLimitiSet" EntityType="ZFI_GO_EXPENSE_SRV.OdenecekTutarLimiti" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:addressable="false" sap:content-version="1"/>
+                <EntitySet Name="OdenecekTutarLimitiItemSet" EntityType="ZFI_GO_EXPENSE_SRV.OdenecekTutarLimitiItem" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="BTPlakaSet" EntityType="ZFI_GO_EXPENSE_SRV.BTPlaka" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="OnayBekleyenSet" EntityType="ZFI_GO_EXPENSE_SRV.OnayBekleyen" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:addressable="false" sap:content-version="1"/>
+                <EntitySet Name="OnayBekleyenListSet" EntityType="ZFI_GO_EXPENSE_SRV.OnayBekleyenList" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="OnayGuncelleSet" EntityType="ZFI_GO_EXPENSE_SRV.OnayGuncelle" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:addressable="false" sap:content-version="1"/>
+                <EntitySet Name="DokumanSet" EntityType="ZFI_GO_EXPENSE_SRV.Dokuman" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:addressable="false" sap:content-version="1"/>
+                <EntitySet Name="DokumanSeyahatSet" EntityType="ZFI_GO_EXPENSE_SRV.DokumanSeyahat" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:addressable="false" sap:content-version="1"/>
+                <EntitySet Name="MasrafDokumanFilenameSet" EntityType="ZFI_GO_EXPENSE_SRV.MasrafDokumanFilename" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:addressable="false" sap:content-version="1"/>
+                <EntitySet Name="MasrafDokumanFilenameExpSet" EntityType="ZFI_GO_EXPENSE_SRV.MasrafDokumanFilenameExp" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:addressable="false" sap:content-version="1"/>
+                <EntitySet Name="MasrafKalemDokumanSet" EntityType="ZFI_GO_EXPENSE_SRV.MasrafKalemDokuman" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:addressable="false" sap:content-version="1"/>
+                <EntitySet Name="SeyahatGirisSet" EntityType="ZFI_GO_EXPENSE_SRV.SeyahatGiris" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="SeyahatGirisItemSet" EntityType="ZFI_GO_EXPENSE_SRV.SeyahatGirisItem" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="MasrafGirisSet" EntityType="ZFI_GO_EXPENSE_SRV.MasrafGiris" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="MasrafGirisItemSet" EntityType="ZFI_GO_EXPENSE_SRV.MasrafGirisItem" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="MasrafGirisDokumanSet" EntityType="ZFI_GO_EXPENSE_SRV.MasrafGirisDokuman" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="SeyidGoruntuleSet" EntityType="ZFI_GO_EXPENSE_SRV.SeyidGoruntule" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:addressable="false" sap:content-version="1"/>
+                <EntitySet Name="BTMusterinoSet" EntityType="ZFI_GO_EXPENSE_SRV.BTMusterino" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="KullaniciBilgiSet" EntityType="ZFI_GO_EXPENSE_SRV.KullaniciBilgi" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:addressable="false" sap:content-version="1"/>
+                <EntitySet Name="KullaniciBilgiListSet" EntityType="ZFI_GO_EXPENSE_SRV.KullaniciBilgiList" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="BTUlkeSet" EntityType="ZFI_GO_EXPENSE_SRV.BTUlke" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="BTHavalimaniSet" EntityType="ZFI_GO_EXPENSE_SRV.BTHavalimani" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:addressable="false" sap:content-version="1"/>
+                <EntitySet Name="BTMaksMasrafSatiriSet" EntityType="ZFI_GO_EXPENSE_SRV.BTMaksMasrafSatiri" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="KdvTutariSet" EntityType="ZFI_GO_EXPENSE_SRV.KdvTutari" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:addressable="false" sap:content-version="1"/>
+                <AssociationSet Name="AscBTAktiviteTuruSet" Association="ZFI_GO_EXPENSE_SRV.AscBTAktiviteTuru" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="BakimliTablolarSet" Role="FromRole_AscBTAktiviteTuru"/>
+                    <End EntitySet="BTAktiviteTuruSet" Role="ToRole_AscBTAktiviteTuru"/>
+                </AssociationSet>
+                <AssociationSet Name="AscBTOdemeTuruSet" Association="ZFI_GO_EXPENSE_SRV.AscBTOdemeTuru" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="BakimliTablolarSet" Role="FromRole_AscBTOdemeTuru"/>
+                    <End EntitySet="BTOdemeTuruSet" Role="ToRole_AscBTOdemeTuru"/>
+                </AssociationSet>
+                <AssociationSet Name="AscBTOdemeSekliSet" Association="ZFI_GO_EXPENSE_SRV.AscBTOdemeSekli" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="BakimliTablolarSet" Role="FromRole_AscBTOdemeSekli"/>
+                    <End EntitySet="BTOdemeSekliSet" Role="ToRole_AscBTOdemeSekli"/>
+                </AssociationSet>
+                <AssociationSet Name="AscBTUlkeSet" Association="ZFI_GO_EXPENSE_SRV.AscBTUlke" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="BakimliTablolarSet" Role="FromRole_AscBTUlke"/>
+                    <End EntitySet="BTUlkeSet" Role="ToRole_AscBTUlke"/>
+                </AssociationSet>
+                <AssociationSet Name="AscOdenecekTutarLimitiItemSet" Association="ZFI_GO_EXPENSE_SRV.AscOdenecekTutarLimitiItem" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="OdenecekTutarLimitiSet" Role="FromRole_AscOdenecekTutarLimitiItem"/>
+                    <End EntitySet="OdenecekTutarLimitiItemSet" Role="ToRole_AscOdenecekTutarLimitiItem"/>
+                </AssociationSet>
+                <AssociationSet Name="AscMasrafGirisItemSet" Association="ZFI_GO_EXPENSE_SRV.AscMasrafGirisItem" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="MasrafGirisSet" Role="FromRole_AscMasrafGirisItem"/>
+                    <End EntitySet="MasrafGirisItemSet" Role="ToRole_AscMasrafGirisItem"/>
+                </AssociationSet>
+                <AssociationSet Name="AscBTSaticiKoduSet" Association="ZFI_GO_EXPENSE_SRV.AscBTSaticiKodu" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="BakimliTablolarSet" Role="FromRole_AscBTSaticiKodu"/>
+                    <End EntitySet="BTSaticiKoduSet" Role="ToRole_AscBTSaticiKodu"/>
+                </AssociationSet>
+                <AssociationSet Name="AscListelemeMasrafSet" Association="ZFI_GO_EXPENSE_SRV.AscListelemeMasraf" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="ListelemeSet" Role="FromRole_AscListelemeMasraf"/>
+                    <End EntitySet="ListelemeMasrafSet" Role="ToRole_AscListelemeMasraf"/>
+                </AssociationSet>
+                <AssociationSet Name="AscBTMasrafTuruSet" Association="ZFI_GO_EXPENSE_SRV.AscBTMasrafTuru" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="BakimliTablolarSet" Role="FromRole_AscBTMasrafTuru"/>
+                    <End EntitySet="BTMasrafTuruSet" Role="ToRole_AscBTMasrafTuru"/>
+                </AssociationSet>
+                <AssociationSet Name="AscListelemeSeySet" Association="ZFI_GO_EXPENSE_SRV.AscListelemeSey" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="ListelemeSet" Role="FromRole_AscListelemeSey"/>
+                    <End EntitySet="ListelemeSeySet" Role="ToRole_AscListelemeSey"/>
+                </AssociationSet>
+                <AssociationSet Name="AscBTBelgeTuruSet" Association="ZFI_GO_EXPENSE_SRV.AscBTBelgeTuru" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="BakimliTablolarSet" Role="FromRole_AscBTBelgeTuru"/>
+                    <End EntitySet="BTBelgeTuruSet" Role="ToRole_AscBTBelgeTuru"/>
+                </AssociationSet>
+                <AssociationSet Name="AscSeyahatGirisItemSet" Association="ZFI_GO_EXPENSE_SRV.AscSeyahatGirisItem" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="SeyahatGirisSet" Role="FromRole_AscSeyahatGirisItem"/>
+                    <End EntitySet="SeyahatGirisItemSet" Role="ToRole_AscSeyahatGirisItem"/>
+                </AssociationSet>
+                <AssociationSet Name="AscListelemeSeyKalemSet" Association="ZFI_GO_EXPENSE_SRV.AscListelemeSeyKalem" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="ListelemeSet" Role="FromRole_AscListelemeSeyKalem"/>
+                    <End EntitySet="ListelemeSeyKalemSet" Role="ToRole_AscListelemeSeyKalem"/>
+                </AssociationSet>
+                <AssociationSet Name="AscBTParaBirimiSet" Association="ZFI_GO_EXPENSE_SRV.AscBTParaBirimi" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="BakimliTablolarSet" Role="FromRole_AscBTParaBirimi"/>
+                    <End EntitySet="BTParaBirimiSet" Role="ToRole_AscBTParaBirimi"/>
+                </AssociationSet>
+                <AssociationSet Name="AscSeyahatOrgItemSet" Association="ZFI_GO_EXPENSE_SRV.AscSeyahatOrgItem" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="SeyahatOrgSet" Role="FromRole_AscSeyahatOrgItem"/>
+                    <End EntitySet="SeyahatOrgItemSet" Role="ToRole_AscSeyahatOrgItem"/>
+                </AssociationSet>
+                <AssociationSet Name="AscBTPlakaSet" Association="ZFI_GO_EXPENSE_SRV.AscBTPlaka" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="BakimliTablolarSet" Role="FromRole_AscBTPlaka"/>
+                    <End EntitySet="BTPlakaSet" Role="ToRole_AscBTPlaka"/>
+                </AssociationSet>
+                <AssociationSet Name="AscBTMaksMasrafSatiriSet" Association="ZFI_GO_EXPENSE_SRV.AscBTMaksMasrafSatiri" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="BakimliTablolarSet" Role="FromRole_AscBTMaksMasrafSatiri"/>
+                    <End EntitySet="BTMaksMasrafSatiriSet" Role="ToRole_AscBTMaksMasrafSatiri"/>
+                </AssociationSet>
+                <AssociationSet Name="AscBTKdvSet" Association="ZFI_GO_EXPENSE_SRV.AscBTKdv" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="BakimliTablolarSet" Role="FromRole_AscBTKdv"/>
+                    <End EntitySet="BTKdvSet" Role="ToRole_AscBTKdv"/>
+                </AssociationSet>
+                <AssociationSet Name="AscKullaniciBilgiListSet" Association="ZFI_GO_EXPENSE_SRV.AscKullaniciBilgiList" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="KullaniciBilgiSet" Role="FromRole_AscKullaniciBilgiList"/>
+                    <End EntitySet="KullaniciBilgiListSet" Role="ToRole_AscKullaniciBilgiList"/>
+                </AssociationSet>
+                <AssociationSet Name="AscListelemeAvansSet" Association="ZFI_GO_EXPENSE_SRV.AscListelemeAvans" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="ListelemeSet" Role="FromRole_AscListelemeAvans"/>
+                    <End EntitySet="ListelemeAvansSet" Role="ToRole_AscListelemeAvans"/>
+                </AssociationSet>
+                <AssociationSet Name="AscMasrafGirisDokumanSet" Association="ZFI_GO_EXPENSE_SRV.AscMasrafGirisDokuman" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="MasrafGirisSet" Role="FromRole_AscMasrafGirisDokuman"/>
+                    <End EntitySet="MasrafGirisDokumanSet" Role="ToRole_AscMasrafGirisDokuman"/>
+                </AssociationSet>
+                <AssociationSet Name="AscBTMusterinoSet" Association="ZFI_GO_EXPENSE_SRV.AscBTMusterino" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="BakimliTablolarSet" Role="FromRole_AscBTMusterino"/>
+                    <End EntitySet="BTMusterinoSet" Role="ToRole_AscBTMusterino"/>
+                </AssociationSet>
+                <AssociationSet Name="AscListelemeMasrafKalemSet" Association="ZFI_GO_EXPENSE_SRV.AscListelemeMasrafKalem" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="ListelemeSet" Role="FromRole_AscListelemeMasrafKalem"/>
+                    <End EntitySet="ListelemeMasrafKalemSet" Role="ToRole_AscListelemeMasrafKalem"/>
+                </AssociationSet>
+                <AssociationSet Name="AscBTSeyahatTuruSet" Association="ZFI_GO_EXPENSE_SRV.AscBTSeyahatTuru" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="BakimliTablolarSet" Role="FromRole_AscBTSeyahatTuru"/>
+                    <End EntitySet="BTSeyahatTuruSet" Role="ToRole_AscBTSeyahatTuru"/>
+                </AssociationSet>
+                <AssociationSet Name="AscBTIllerSet" Association="ZFI_GO_EXPENSE_SRV.AscBTIller" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="BakimliTablolarSet" Role="FromRole_AscBTIller"/>
+                    <End EntitySet="BTIllerSet" Role="ToRole_AscBTIller"/>
+                </AssociationSet>
+                <AssociationSet Name="AscBTKonaklamaSet" Association="ZFI_GO_EXPENSE_SRV.AscBTKonaklama" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="BakimliTablolarSet" Role="FromRole_AscBTKonaklama"/>
+                    <End EntitySet="BTKonaklamaSet" Role="ToRole_AscBTKonaklama"/>
+                </AssociationSet>
+                <AssociationSet Name="AscMasrafDokumanFilenameExpSet" Association="ZFI_GO_EXPENSE_SRV.AscMasrafDokumanFilenameExp" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="MasrafDokumanFilenameSet" Role="FromRole_AscMasrafDokumanFilenameExp"/>
+                    <End EntitySet="MasrafDokumanFilenameExpSet" Role="ToRole_AscMasrafDokumanFilenameExp"/>
+                </AssociationSet>
+                <AssociationSet Name="AscBTMasrafHesapSet" Association="ZFI_GO_EXPENSE_SRV.AscBTMasrafHesap" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="BakimliTablolarSet" Role="FromRole_AscBTMasrafHesap"/>
+                    <End EntitySet="BTMasrafHesapSet" Role="ToRole_AscBTMasrafHesap"/>
+                </AssociationSet>
+                <AssociationSet Name="AscBTLimitBakimSet" Association="ZFI_GO_EXPENSE_SRV.AscBTLimitBakim" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="BakimliTablolarSet" Role="FromRole_AscBTLimitBakim"/>
+                    <End EntitySet="BTLimitBakimSet" Role="ToRole_AscBTLimitBakim"/>
+                </AssociationSet>
+                <AssociationSet Name="AscOnayBekleyenListSet" Association="ZFI_GO_EXPENSE_SRV.AscOnayBekleyenList" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="OnayBekleyenSet" Role="FromRole_AscOnayBekleyenList"/>
+                    <End EntitySet="OnayBekleyenListSet" Role="ToRole_AscOnayBekleyenList"/>
+                </AssociationSet>
+                <AssociationSet Name="AscBTHavalimaniSet" Association="ZFI_GO_EXPENSE_SRV.AscBTHavalimani" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="BakimliTablolarSet" Role="FromRole_AscBTHavalimani"/>
+                    <End EntitySet="BTHavalimaniSet" Role="ToRole_AscBTHavalimani"/>
+                </AssociationSet>
+                <AssociationSet Name="AscBTUlasimTuruSet" Association="ZFI_GO_EXPENSE_SRV.AscBTUlasimTuru" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="BakimliTablolarSet" Role="FromRole_AscBTUlasimTuru"/>
+                    <End EntitySet="BTUlasimTuruSet" Role="ToRole_AscBTUlasimTuru"/>
+                </AssociationSet>
+                <AssociationSet Name="AscBTIcsiparisSet" Association="ZFI_GO_EXPENSE_SRV.AscBTIcsiparis" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="BakimliTablolarSet" Role="FromRole_AscBTIcsiparis"/>
+                    <End EntitySet="BTIcsiparisSet" Role="ToRole_AscBTIcsiparis"/>
+                </AssociationSet>
+            </EntityContainer>
+            <Annotation Term="Core.SchemaVersion" String="1.0.0" xmlns="http://docs.oasis-open.org/odata/ns/edm"/>
+            <atom:link rel="self" href="http://10.84.200.33:8000/sap/opu/odata/sap/ZFI_GO_EXPENSE_SRV/$metadata" xmlns:atom="http://www.w3.org/2005/Atom"/>
+            <atom:link rel="latest-version" href="http://10.84.200.33:8000/sap/opu/odata/sap/ZFI_GO_EXPENSE_SRV/$metadata" xmlns:atom="http://www.w3.org/2005/Atom"/>
+        </Schema>
+    </edmx:DataServices>
+</edmx:Edmx>

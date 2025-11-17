@@ -1,0 +1,672 @@
+<core:FragmentDefinition xmlns="sap.m"
+	xmlns:f="sap.ui.layout.form"
+	xmlns:core="sap.ui.core" controllerName="com.golive.goexpenseonay.controller.ApproveListDialog">
+	<Dialog horizontalScrolling="true" showHeader="true" state="None" stretch="false" title="Seyahat, Avans ve Masraf Detayları" titleAlignment="Center" type="Standard" verticalScrolling="true" contentHeight="1368px" contentWidth="1920px">
+		<content>
+			<ScrollContainer height="600px" vertical="true" focusable="true">
+				<OverflowToolbar visible="{= ${main>/isSeyList} === 'X' ? true : false}">
+					<Title text="Seyahat Bilgileri" />
+					<ToolbarSpacer />
+				</OverflowToolbar>
+				<f:Form editable="false" visible="{= ${main>/isSeyList} === 'X' ? true : false}">
+					<f:layout>
+						<f:ResponsiveGridLayout labelSpanXL="4" labelSpanL="4" labelSpanM="4" labelSpanS="12" adjustLabelSpan="false" emptySpanXL="0" emptySpanL="4" emptySpanM="0" emptySpanS="0" columnsXL="2" columnsL="2" columnsM="2" singleContainerFullSize="false" />
+					</f:layout>
+					<f:formContainers>
+						<f:FormContainer title="">
+							<f:formElements>
+								<f:FormElement>
+									<f:label>
+										<Label text="Seyahat No " design="Bold" width="100%" required="false" textAlign="Begin" textDirection="Inherit" visible="true" />
+									</f:label>
+									<f:fields>
+										<Text text="{main>/SeyAvansBilgiSeyListSet/Seyid}" />
+									</f:fields>
+								</f:FormElement>
+								<f:FormElement>
+									<f:label>
+										<Label text="Belge Tarihi" design="Bold" width="100%" required="false" textAlign="Begin" textDirection="Inherit" visible="true" />
+									</f:label>
+									<f:fields>
+										<Text text="{path: 'main>/SeyAvansBilgiSeyListSet/Erdat', formatter: '.formatter.dateFormat' }" />
+									</f:fields>
+								</f:FormElement>
+								<f:FormElement>
+									<f:label>
+										<Label text="Lokasyon" design="Bold" width="100%" required="false" textAlign="Begin" textDirection="Inherit" visible="true" />
+									</f:label>
+									<f:fields>
+										<Text text="{main>/SeyAvansBilgiSeyListSet/YurtBilgi}" />
+									</f:fields>
+								</f:FormElement>
+								<f:FormElement>
+									<f:label>
+										<Label text="Seyahat Türü" design="Bold" width="100%" required="false" textAlign="Begin" textDirection="Inherit" visible="true" />
+									</f:label>
+									<f:fields>
+										<Text text="{main>/SeyAvansBilgiSeyListSet/SeyahatTuruTanim}" />
+									</f:fields>
+								</f:FormElement>
+								<f:FormElement>
+									<f:label>
+										<Label text="Güzergah Bilgisi " design="Bold" width="100%" required="false" textAlign="Begin" textDirection="Inherit" visible="true" />
+									</f:label>
+									<f:fields>
+										<Text text="{main>/SeyAvansBilgiSeyListSet/GuzergahBilgiTanim}" />
+									</f:fields>
+								</f:FormElement>
+								<f:FormElement>
+									<f:label>
+										<Label text="Avans Tutarı" design="Bold" width="100%" required="false" textAlign="Begin" textDirection="Inherit" visible="true" />
+									</f:label>
+									<f:fields>
+										<Text text="{main>/SeyAvansBilgiSeyListSet/AvansTutari}" />
+									</f:fields>
+								</f:FormElement>
+								<f:FormElement>
+									<f:label>
+										<Label text="Avans Para Birimi" design="Bold" width="100%" required="false" textAlign="Begin" textDirection="Inherit" visible="true" />
+									</f:label>
+									<f:fields>
+										<Text text="{main>/SeyAvansBilgiSeyListSet/AvansParabirimi}" />
+									</f:fields>
+								</f:FormElement>
+							</f:formElements>
+						</f:FormContainer>
+						<f:FormContainer title="">
+							<f:formElements>
+								<f:FormElement>
+									<f:label>
+										<Label text="Form Sahibi" design="Bold" width="100%" required="false" textAlign="Begin" textDirection="Inherit" visible="true" />
+									</f:label>
+									<f:fields>
+										<Text text="{main>/SeyAvansBilgiSeyListSet/FormSahibiTanim}" />
+									</f:fields>
+								</f:FormElement>
+								<f:FormElement>
+									<f:label>
+										<Label text="Form Sahibi Tanıtıcısı" design="Bold" width="100%" required="false" textAlign="Begin" textDirection="Inherit" visible="true" />
+									</f:label>
+									<f:fields>
+										<Text text="{main>/SeyAvansBilgiSeyListSet/FormSahibiTaniticisi}" />
+									</f:fields>
+								</f:FormElement>
+								<f:FormElement>
+									<f:label>
+										<Label text="Statü" design="Bold" width="100%" required="false" textAlign="Begin" textDirection="Inherit" visible="true" />
+									</f:label>
+									<f:fields>
+										<Text text="{main>/SeyAvansBilgiSeyListSet/Statu}" />
+									</f:fields>
+								</f:FormElement>
+								<f:FormElement>
+									<f:label>
+										<Label text="Onaycı" design="Bold" width="100%" required="false" textAlign="Begin" textDirection="Inherit" visible="true" />
+									</f:label>
+									<f:fields>
+										<Text text="{main>/SeyAvansBilgiSeyListSet/Onayci}" />
+									</f:fields>
+								</f:FormElement>
+								<f:FormElement>
+									<f:label>
+										<Label text="Ret Nedeni" design="Bold" width="100%" required="false" textAlign="Begin" textDirection="Inherit" visible="true" />
+									</f:label>
+									<f:fields>
+										<Text text="{main>/SeyAvansBilgiSeyListSet/RedNedeni}" />
+									</f:fields>
+								</f:FormElement>
+								
+							</f:formElements>
+						</f:FormContainer>
+					</f:formContainers>
+				</f:Form>
+				<OverflowToolbar visible="{= ${main>/isMasrafList} === 'X' ? true : false}">
+					<Title text="Masraf Bilgileri" />
+					<ToolbarSpacer />
+				</OverflowToolbar>
+				<f:Form editable="false" visible="{= ${main>/isMasrafList} === 'X' ? true : false}">
+					<f:layout>
+						<f:ResponsiveGridLayout labelSpanXL="4" labelSpanL="4" labelSpanM="4" labelSpanS="12" adjustLabelSpan="false" emptySpanXL="0" emptySpanL="4" emptySpanM="0" emptySpanS="0" columnsXL="2" columnsL="2" columnsM="2" singleContainerFullSize="false" />
+					</f:layout>
+					<f:formContainers>
+						<f:FormContainer title="">
+							<f:formElements>
+								<f:FormElement>
+									<f:label>
+										<Label text="Masraf No " design="Bold" width="100%" required="false" textAlign="Begin" textDirection="Inherit" visible="true" />
+									</f:label>
+									<f:fields>
+										<Text text="{main>/SeyAvansBilgiMasrafListSet/Masrafid}" />
+									</f:fields>
+								</f:FormElement>
+								<f:FormElement>
+									<f:label>
+										<Label text="Belge Tarihi" design="Bold" width="100%" required="false" textAlign="Begin" textDirection="Inherit" visible="true" />
+									</f:label>
+									<f:fields>
+										<Text text="{path: 'main>/SeyAvansBilgiMasrafListSet/Erdat', formatter: '.formatter.dateFormat' }" />
+									</f:fields>
+								</f:FormElement>
+								<f:FormElement>
+									<f:label>
+										<Label text="Toplam Tutar" design="Bold" width="100%" required="false" textAlign="Begin" textDirection="Inherit" visible="true" />
+									</f:label>
+									<f:fields>
+										<Text text="{path: 'main>/SeyAvansBilgiMasrafListSet/ToplamTutar', formatter: '.formatter.tutarFormat'}" />
+									</f:fields>
+								</f:FormElement>
+								<f:FormElement>
+									<f:label>
+										<Label text="Para Birimi" design="Bold" width="100%" required="false" textAlign="Begin" textDirection="Inherit" visible="true" />
+									</f:label>
+									<f:fields>
+										<Text text="{main>/SeyAvansBilgiMasrafListSet/ParaBirimi}" />
+									</f:fields>
+								</f:FormElement>
+								<!-- <f:FormElement>
+									<f:label>
+										<Label text="Statü" design="Bold" width="100%" required="false" textAlign="Begin" textDirection="Inherit" visible="true" />
+									</f:label>
+									<f:fields>
+										<Text text="{main>/SeyAvansBilgiMasrafListSet/Statu}" />
+									</f:fields>
+								</f:FormElement>
+								<f:FormElement>
+									<f:label>
+										<Label text="Ret Nedeni" design="Bold" width="100%" required="false" textAlign="Begin" textDirection="Inherit" visible="true" />
+									</f:label>
+									<f:fields>
+										<Text text="{main>/SeyAvansBilgiMasrafListSet/RedNedeni}" />
+									</f:fields>
+								</f:FormElement> -->
+								<f:FormElement>
+									<f:label>
+										<Label text="Onaycı" design="Bold" width="100%" required="false" textAlign="Begin" textDirection="Inherit" visible="true" />
+									</f:label>
+									<f:fields>
+										<Text text="{main>/SeyAvansBilgiMasrafListSet/Onayci}" />
+									</f:fields>
+								</f:FormElement>
+							</f:formElements>
+						</f:FormContainer>
+					</f:formContainers>
+				</f:Form>
+				<OverflowToolbar visible="{= ${main>/isAvansList} === 'X' ? true : false}">
+					<Title text="Avans Bilgileri" />
+					<ToolbarSpacer />
+				</OverflowToolbar>
+				<f:Form editable="false" visible="{= ${main>/isAvansList} === 'X' ? true : false}">
+					<f:layout>
+						<f:ResponsiveGridLayout labelSpanXL="4" labelSpanL="4" labelSpanM="4" labelSpanS="12" adjustLabelSpan="false" emptySpanXL="0" emptySpanL="4" emptySpanM="0" emptySpanS="0" columnsXL="2" columnsL="2" columnsM="2" singleContainerFullSize="false" />
+					</f:layout>
+					<f:formContainers>
+						<f:FormContainer title="">
+							<f:formElements>
+								<f:FormElement>
+									<f:label>
+										<Label text="Avans No " design="Bold" width="100%" required="false" textAlign="Begin" textDirection="Inherit" visible="true" />
+									</f:label>
+									<f:fields>
+										<Text text="{main>/SeyAvansBilgiAvansListSet/Avansid}" />
+									</f:fields>
+								</f:FormElement>
+								<f:FormElement>
+									<f:label>
+										<Label text="Talep İşlem Tarihi" design="Bold" width="100%" required="false" textAlign="Begin" textDirection="Inherit" visible="true" />
+									</f:label>
+									<f:fields>
+										<Text text="{path: 'main>/SeyAvansBilgiAvansListSet/Erdat', formatter: '.formatter.dateFormat' }" />
+									</f:fields>
+								</f:FormElement>
+								<f:FormElement>
+									<f:label>
+										<Label text="Avans Ödenecek Tarihi" design="Bold" width="100%" required="false" textAlign="Begin" textDirection="Inherit" visible="true" />
+									</f:label>
+									<f:fields>
+										<Text text="{path: 'main>/SeyAvansBilgiAvansListSet/AvansTarihi', formatter: '.formatter.dateFormat' }"/>
+									</f:fields>
+								</f:FormElement>
+								<f:FormElement>
+									<f:label>
+										<Label text="Talebi Yapan Kullanıcı" design="Bold" width="100%" required="false" textAlign="Begin" textDirection="Inherit" visible="true" />
+									</f:label>
+									<f:fields>
+										<Text text="{main>/SeyAvansBilgiAvansListSet/TalebiYapan}" />
+									</f:fields>
+								</f:FormElement>
+								<f:FormElement>
+									<f:label>
+										<Label text="Avans Tutarı" design="Bold" width="100%" required="false" textAlign="Begin" textDirection="Inherit" visible="true" />
+									</f:label>
+									<f:fields>
+										<Text text="{path: 'main>/SeyAvansBilgiAvansListSet/AvansTutari', formatter: '.formatter.tutarFormat'}" />
+									</f:fields>
+								</f:FormElement>
+								<f:FormElement>
+									<f:label>
+										<Label text="Avans Bakiyesi" design="Bold" width="100%" required="false" textAlign="Begin" textDirection="Inherit" visible="true" />
+									</f:label>
+									<f:fields>
+										<Text text="{path: 'main>/SeyAvansBilgiAvansListSet/KalanAvansTutari', formatter: '.formatter.tutarFormat'}" />
+									</f:fields>
+								</f:FormElement>
+								<f:FormElement>
+									<f:label>
+										<Label text="Devreden Avans Tutarı" design="Bold" width="100%" required="false" textAlign="Begin" textDirection="Inherit" visible="true" />
+									</f:label>
+									<f:fields>
+										<Text text="{path: 'main>/SeyAvansBilgiAvansListSet/DevredenAvansTutari', formatter: '.formatter.tutarFormat'}" />
+									</f:fields>
+								</f:FormElement>
+								<f:FormElement>
+									<f:label>
+										<Label text="Para Birimi" design="Bold" width="100%" required="false" textAlign="Begin" textDirection="Inherit" visible="true" />
+									</f:label>
+									<f:fields>
+										<Text text="{main>/SeyAvansBilgiAvansListSet/ParaBirimi}" />
+									</f:fields>
+								</f:FormElement>
+								<!-- <f:FormElement>
+									<f:label>
+										<Label text="Statü" design="Bold" width="100%" required="false" textAlign="Begin" textDirection="Inherit" visible="true" />
+									</f:label>
+									<f:fields>
+										<Text text="{main>/SeyAvansBilgiAvansListSet/Statu}" />
+									</f:fields>
+								</f:FormElement>
+                                <f:FormElement>
+									<f:label>
+										<Label text="Masraf Statü" design="Bold" width="100%" required="false" textAlign="Begin" textDirection="Inherit" visible="true" />
+									</f:label>
+									<f:fields>
+										<Text text="{main>/SeyAvansBilgiAvansListSet/MasrafStatu}" />
+									</f:fields>
+								</f:FormElement> -->
+								<!-- <f:FormElement>
+									<f:label>
+										<Label text="Ret Nedeni" design="Bold" width="100%" required="false" textAlign="Begin" textDirection="Inherit" visible="true" />
+									</f:label>
+									<f:fields>
+										<Text text="{main>/SeyAvansBilgiAvansListSet/RedNedeni}" />
+									</f:fields>
+								</f:FormElement> -->
+								<f:FormElement>
+									<f:label>
+										<Label text="Onaycı" design="Bold" width="100%" required="false" textAlign="Begin" textDirection="Inherit" visible="true" />
+									</f:label>
+									<f:fields>
+										<Text text="{main>/SeyAvansBilgiAvansListSet/Onayci}" />
+									</f:fields>
+								</f:FormElement>
+								<!-- <f:FormElement>
+									<f:label>
+										<Label text="Masraf Ret Nedeni" design="Bold" width="100%" required="false" textAlign="Begin" textDirection="Inherit" visible="true" />
+									</f:label>
+									<f:fields>
+										<Text text="{main>/SeyAvansBilgiAvansListSet/MasrafRedNedeni}" />
+									</f:fields>
+								</f:FormElement> -->
+								<f:FormElement>
+									<f:label>
+										<Label text="Açıklama" design="Bold" width="100%" required="false" textAlign="Begin" textDirection="Inherit" visible="true" />
+									</f:label>
+									<f:fields>
+										<Text text="{main>/SeyAvansBilgiAvansListSet/Aciklama}" />
+									</f:fields>
+								</f:FormElement>
+							</f:formElements>
+						</f:FormContainer>
+					</f:formContainers>
+				</f:Form>
+				<OverflowToolbar visible="{= ${main>/isSeyKalemList} === 'X' ? true : false}">
+					<Title text="Seyahat Kalemleri" />
+					<ToolbarSpacer />
+				</OverflowToolbar>
+				<ScrollContainer height="auto" vertical="true" focusable="true">
+					<Table noDataText="No data" mode="None" items="{main>/SeyAvansBilgiSeyKalemListSet}" showSeparators="All" growing="true" growingThreshold="20" growingScrollToLoad="true" class="sapUiResponsiveMargin" modeAnimationOn="false" sticky="ColumnHeaders" width="auto" visible="{= ${main>/isSeyKalemList} === 'X' ? true : false}">
+						<columns>
+							<Column width="90px" hAlign="Left" vAlign="Top" minScreenWidth="Tablet" demandPopin="true" popinDisplay="Inline" mergeDuplicates="false">
+								<header>
+									<Text text="Gidiş Tarihi" width="auto" maxLines="1" wrapping="false" textAlign="Begin" textDirection="Inherit" visible="true" />
+								</header>
+								<footer />
+							</Column>
+							<Column width="90px" hAlign="Left" vAlign="Top" minScreenWidth="Tablet" demandPopin="true" popinDisplay="Inline" mergeDuplicates="false">
+								<header>
+									<Text text="Dönüş Tarihi" width="auto" maxLines="2" wrapping="true" textAlign="Begin" textDirection="Inherit" visible="true" />
+								</header>
+								<footer />
+							</Column>
+							<Column width="90px" hAlign="Left" vAlign="Top" minScreenWidth="Tablet" demandPopin="true" popinDisplay="Inline" mergeDuplicates="false">
+								<header>
+									<Text text="Çıkış Lokasyonu" width="auto" maxLines="2" wrapping="true" textAlign="Begin" textDirection="Inherit" visible="true" />
+								</header>
+								<footer />
+							</Column>
+							<Column width="90px" hAlign="Left" vAlign="Top" minScreenWidth="Tablet" demandPopin="true" popinDisplay="Inline" mergeDuplicates="false">
+								<header>
+									<Text text="Varış Lokasyonu" width="auto" maxLines="2" wrapping="true" textAlign="Begin" textDirection="Inherit" visible="true" />
+								</header>
+								<footer />
+							</Column>
+							<Column width="80px" hAlign="Left" vAlign="Top" minScreenWidth="Tablet" demandPopin="true" popinDisplay="Inline" mergeDuplicates="false">
+								<header>
+									<Text text="Ulaşım Türü" width="auto" maxLines="2" wrapping="true" textAlign="Begin" textDirection="Inherit" visible="true" />
+								</header>
+								<footer />
+							</Column>
+							<Column width="100px" hAlign="Left" vAlign="Top" minScreenWidth="Tablet" demandPopin="true" popinDisplay="Inline" mergeDuplicates="false">
+								<header>
+									<Text text="Plaka (Şirket Aracı ise)" width="auto" maxLines="2" wrapping="true" textAlign="Begin" textDirection="Inherit" visible="true" />
+								</header>
+								<footer />
+							</Column>
+							<Column width="90px" hAlign="Left" vAlign="Top" minScreenWidth="Tablet" demandPopin="true" popinDisplay="Inline" mergeDuplicates="false">
+								<header>
+									<Text text="Konaklama Bilgisi" width="auto" maxLines="2" wrapping="true" textAlign="Begin" textDirection="Inherit" visible="true" />
+								</header>
+								<footer />
+							</Column>
+							<Column width="200px" hAlign="Left" vAlign="Top" minScreenWidth="Tablet" demandPopin="true" popinDisplay="Inline" mergeDuplicates="false">
+								<header>
+									<Text text="Yakıt Talep Miktarı Limit bilgisi(şirket tahsisli aracı ise)" width="auto" maxLines="2" wrapping="true" textAlign="Begin" textDirection="Inherit" visible="true" />
+								</header>
+								<footer />
+							</Column>
+							<Column width="90px" hAlign="Left" vAlign="Top" minScreenWidth="Tablet" demandPopin="true" popinDisplay="Inline" mergeDuplicates="false">
+								<header>
+									<Text text="Aktivite Türü" width="auto" maxLines="2" wrapping="true" textAlign="Begin" textDirection="Inherit" visible="true" />
+								</header>
+								<footer />
+							</Column>
+							<Column width="90px" hAlign="Left" vAlign="Top" minScreenWidth="Tablet" demandPopin="true" popinDisplay="Inline" mergeDuplicates="false">
+								<header>
+									<Text text="Hizmet Tutarı" width="auto" maxLines="2" wrapping="true" textAlign="Begin" textDirection="Inherit" visible="true" />
+								</header>
+								<footer />
+							</Column>
+							<!-- <Column width="90px" hAlign="Left" vAlign="Top" minScreenWidth="Tablet" demandPopin="true" popinDisplay="Inline" mergeDuplicates="false">
+								<header>
+									<Text text="Limit Dışı" width="auto" maxLines="2" wrapping="true" textAlign="Begin" textDirection="Inherit" visible="true" />
+								</header>
+								<footer />
+							</Column> -->
+							<!-- <Column width="120px" hAlign="Left" vAlign="Top" minScreenWidth="Tablet" demandPopin="true" popinDisplay="Inline" mergeDuplicates="false">
+								<header>
+									<Text text="Anlaşma Dışı Konaklama" width="auto" maxLines="2" wrapping="true" textAlign="Begin" textDirection="Inherit" visible="true" />
+								</header>
+								<footer />
+							</Column> -->
+							<!-- <Column width="90px" hAlign="Left" vAlign="Top" minScreenWidth="Tablet" demandPopin="true" popinDisplay="Inline" mergeDuplicates="false">
+								<header>
+									<Text text="Sefer Saati" width="auto" maxLines="2" wrapping="true" textAlign="Begin" textDirection="Inherit" visible="true" />
+								</header>
+								<footer />
+							</Column>
+							<Column width="90px" hAlign="Left" vAlign="Top" minScreenWidth="Tablet" demandPopin="true" popinDisplay="Inline" mergeDuplicates="false">
+								<header>
+									<Text text="Sefer Bilgi" width="auto" maxLines="2" wrapping="true" textAlign="Begin" textDirection="Inherit" visible="true" />
+								</header>
+								<footer />
+							</Column> -->
+							<Column width="100px" hAlign="Left" vAlign="Top" minScreenWidth="Tablet" demandPopin="true" popinDisplay="Inline" mergeDuplicates="false">
+								<header>
+									<Text text="Havalimanı" width="auto" maxLines="2" wrapping="true" textAlign="Begin" textDirection="Inherit" visible="true" />
+								</header>
+								<footer />
+							</Column>
+							<!-- <Column width="200px" hAlign="Left" vAlign="Top" minScreenWidth="Tablet" demandPopin="true" popinDisplay="Inline" mergeDuplicates="false">
+								<header>
+									<Text text="Vize Talep Edilen Ülke" width="auto" maxLines="2" wrapping="true" textAlign="Begin" textDirection="Inherit" visible="true" />
+								</header>
+								<footer />
+							</Column> -->
+							<!-- <Column width="90px" hAlign="Left" vAlign="Top" minScreenWidth="Tablet" demandPopin="true" popinDisplay="Inline" mergeDuplicates="false">
+								<header>
+									<Text text="Vize Süresi" width="auto" maxLines="2" wrapping="true" textAlign="Begin" textDirection="Inherit" visible="true" />
+								</header>
+								<footer />
+							</Column>
+							<Column width="150px" hAlign="Left" vAlign="Top" minScreenWidth="Tablet" demandPopin="true" popinDisplay="Inline" mergeDuplicates="false">
+								<header>
+									<Text text="Vize Açıklaması" width="auto" maxLines="2" wrapping="true" textAlign="Begin" textDirection="Inherit" visible="true" />
+								</header>
+								<footer />
+							</Column> -->
+							<Column width="150px" hAlign="Left" vAlign="Top" minScreenWidth="Tablet" demandPopin="true" popinDisplay="Inline" mergeDuplicates="false">
+								<header>
+									<Text text="Açıklama" width="auto" maxLines="1" wrapping="false" textAlign="Begin" textDirection="Inherit" visible="true" />
+								</header>
+								<footer />
+							</Column>
+							<!-- <Column width="150px" hAlign="Left" vAlign="Top" minScreenWidth="Tablet" demandPopin="true" popinDisplay="Inline" mergeDuplicates="false">
+								<header>
+									<Text text="Org. Açıklama" width="auto" maxLines="1" wrapping="false" textAlign="Begin" textDirection="Inherit" visible="true" />
+								</header>
+								<footer />
+							</Column> -->
+							<Column width="70px" hAlign="Left" vAlign="Top" minScreenWidth="Tablet" demandPopin="true" popinDisplay="Inline" mergeDuplicates="false">
+								<header>
+									<Text text="" width="auto" maxLines="1" wrapping="false" textAlign="Begin" textDirection="Inherit" visible="true" />
+								</header>
+								<footer />
+							</Column>
+							<Column width="70px" hAlign="Left" vAlign="Top" minScreenWidth="Tablet" demandPopin="true" popinDisplay="Inline" mergeDuplicates="false">
+								<header>
+									<Text text="" width="auto" maxLines="1" wrapping="false" textAlign="Begin" textDirection="Inherit" visible="true" />
+								</header>
+								<footer />
+							</Column>
+							<Column width="70px" hAlign="Left" vAlign="Top" minScreenWidth="Tablet" vidsible="false" demandPopin="true" popinDisplay="Inline" mergeDuplicates="false">
+								<header>
+									<Text text="" width="auto" maxLines="1" wrapping="false" textAlign="Begin" textDirection="Inherit" visible="true" />
+								</header>
+								<footer />
+							</Column>
+						</columns>
+						<items>
+							<ColumnListItem type="Active">
+								<cells>
+									<Text text="{path: 'main>GidisTarihi', formatter: '.formatter.dateFormat' }" width="auto" maxLines="1" wrapping="true" visible="true" />
+									<Text text="{path: 'main>DonusTarihi', formatter: '.formatter.dateFormat' }" visible="true" width="auto" wrapping="true" maxLines="3" />
+									<Text text="{main>CikisLokasyon}" visible="true" width="auto" wrapping="true" maxLines="3" />
+									<Text text="{main>VarisLokasyon}" visible="true" width="auto" />
+									<Text text="{main>UlasimTuruTanim}" visible="true" width="auto" />
+									<Text text="{main>PlakaBilgi}" visible="true" width="auto" wrapping="true" maxLines="3" />
+									<Text text="{main>KonaklamaTanim}" visible="true" width="auto" />
+									<Text text="{main>Limit}" visible="true" width="auto" />
+									<Text text="{main>AktiviteTuruTanim}" visible="true" width="auto" />
+									<Text text="{path: 'main>HizmetTutari', formatter: '.formatter.tutarFormat'}" visible="true" width="auto" />
+									<!-- <Text text="{main>LimitDisi}" visible="true" width="auto" /> -->
+									<!-- <Text text="{main>AnlasmaDisiKnklma}" visible="true" width="auto" /> -->
+									<!-- <Text text="{path: 'main>SeferSaati', formatter: '.formatter.hourFormat'}" visible="true" width="auto" /> -->
+									<!-- <Text text="{main>SeferBilgi}" visible="true" width="auto" /> -->
+									<Text text="{main>Havalimani}" growing="true" growingMaxLines="7" width="100%" />
+									<!-- <Text text="{main>VizeUlke}" growing="true" growingMaxLines="7" width="100%" /> -->
+									<!-- <Text text="{main>VizeSuresi}" growing="true" growingMaxLines="7" width="100%" /> -->
+									<!-- <Text text="{main>VizeAciklama}" growing="true" growingMaxLines="7" width="100%" /> -->
+									<Text text="{main>Aciklama}" growing="true" growingMaxLines="7" width="100%" />
+									<!-- <Text text="{main>OrgAciklama}" growing="true" growingMaxLines="7" width="100%" /> -->
+								</cells>
+							</ColumnListItem>
+						</items>
+					</Table>
+				</ScrollContainer>
+				<OverflowToolbar visible="{= ${main>/isMasrafKalemList} === 'X' ? true : false}">
+					<Title text="Masraf Kalemleri" />
+					<ToolbarSpacer />
+					<Button text="Doküman İndir" iconFirst="false" width="auto" enabled="true" visible="true" iconDensityAware="false" press="onOpenFiles" />
+				</OverflowToolbar>
+				<ScrollContainer height="auto" vertical="true" focusable="true">
+					<Table noDataText="No data" mode="None" items="{main>/SeyAvansBilgiMasrafKalemSet}" showSeparators="All" growing="true" growingThreshold="20" growingScrollToLoad="true" class="sapUiResponsiveMargin" modeAnimationOn="false" sticky="ColumnHeaders" width="auto" visible="{= ${main>/isMasrafKalemList} === 'X' ? true : false}">
+						<columns>
+							<Column width="100px" hAlign="Left" vAlign="Top" minScreenWidth="Tablet" demandPopin="true" popinDisplay="Inline" mergeDuplicates="false">
+								<header>
+									<Text text="Ödeme Türü" width="auto" maxLines="3" wrapping="true" textAlign="Begin" textDirection="Inherit" visible="true" />
+								</header>
+								<footer />
+							</Column>
+							<Column width="150px" hAlign="Left" vAlign="Top" minScreenWidth="Tablet" demandPopin="true" popinDisplay="Inline" mergeDuplicates="false">
+								<header>
+									<Text text="Satıcı Kodu" width="auto" maxLines="1" wrapping="true" textAlign="Begin" textDirection="Inherit" visible="true" />
+								</header>
+								<footer />
+							</Column>
+							<Column width="150px" hAlign="Left" vAlign="Top" minScreenWidth="Tablet" demandPopin="true" popinDisplay="Inline" mergeDuplicates="false">
+								<header>
+									<Text text="Belge Türü" width="auto" maxLines="1" wrapping="true" textAlign="Begin" textDirection="Inherit" visible="true" />
+								</header>
+								<footer />
+							</Column>
+							<Column width="100px" hAlign="Left" vAlign="Top" minScreenWidth="Tablet" demandPopin="true" popinDisplay="Inline" mergeDuplicates="false">
+								<header>
+									<Text text="Belge Tarihi" width="auto" maxLines="1" wrapping="true" textAlign="Begin" textDirection="Inherit" visible="true" />
+								</header>
+								<footer />
+							</Column>
+							<Column width="150px" visible="true" hAlign="Left" vAlign="Top" minScreenWidth="Tablet" demandPopin="true" popinDisplay="Inline" mergeDuplicates="false">
+								<header>
+									<Text text="Belge No" width="auto" maxLines="1" wrapping="true" textAlign="Begin" textDirection="Inherit" visible="true" />
+								</header>
+								<footer />
+							</Column>
+							<!-- <Column width="100px" visible="true" hAlign="Left" vAlign="Top" minScreenWidth="Tablet" demandPopin="true" popinDisplay="Inline" mergeDuplicates="false">
+								<header>
+									<Text text="Masraf Saati" width="auto" maxLines="1" wrapping="true" textAlign="Begin" textDirection="Inherit" visible="true" />
+								</header>
+								<footer />
+							</Column> -->
+							<Column width="150px" visible="true" hAlign="Left" vAlign="Top" minScreenWidth="Tablet" demandPopin="true" popinDisplay="Inline" mergeDuplicates="false">
+								<header>
+									<Text text="TCKN/VKN" width="auto" maxLines="1" wrapping="true" textAlign="Begin" textDirection="Inherit" visible="true" />
+								</header>
+								<footer />
+							</Column>
+							<Column width="100px" visible="true" hAlign="Left" vAlign="Top" minScreenWidth="Tablet" demandPopin="true" popinDisplay="Inline" mergeDuplicates="false">
+								<header>
+									<Text text="Ödeme Şekli" width="auto" maxLines="1" wrapping="true" textAlign="Begin" textDirection="Inherit" visible="true" />
+								</header>
+								<footer />
+							</Column>
+							<Column width="100px" visible="true" hAlign="Left" vAlign="Top" minScreenWidth="Tablet" demandPopin="true" popinDisplay="Inline" mergeDuplicates="false">
+								<header>
+									<Text text="Toplam Tutar" width="auto" maxLines="1" wrapping="true" textAlign="Begin" textDirection="Inherit" visible="true" />
+								</header>
+								<footer />
+							</Column>
+							<Column width="100px" visible="true" hAlign="Left" vAlign="Top" minScreenWidth="Tablet" demandPopin="true" popinDisplay="Inline" mergeDuplicates="false">
+								<header>
+									<Text text="Para Birimi" width="auto" maxLines="1" wrapping="true" textAlign="Begin" textDirection="Inherit" visible="true" />
+								</header>
+								<footer />
+							</Column>
+							<!-- <Column width="100px" visible="true" hAlign="Left" vAlign="Top" minScreenWidth="Tablet" demandPopin="true" popinDisplay="Inline" mergeDuplicates="false">
+								<header>
+									<Text text="Kur" width="auto" maxLines="1" wrapping="true" textAlign="Begin" textDirection="Inherit" visible="true" />
+								</header>
+								<footer />
+							</Column> -->
+							<Column width="150px" visible="true" hAlign="Left" vAlign="Top" minScreenWidth="Tablet" demandPopin="true" popinDisplay="Inline" mergeDuplicates="false">
+								<header>
+									<Text text="KDV Göstergesi" width="auto" maxLines="1" wrapping="true" textAlign="Begin" textDirection="Inherit" visible="true" />
+								</header>
+								<footer />
+							</Column>
+							<Column width="100px" visible="true" hAlign="Left" vAlign="Top" minScreenWidth="Tablet" demandPopin="true" popinDisplay="Inline" mergeDuplicates="false">
+								<header>
+									<Text text="KDV Tutarı" width="auto" maxLines="1" wrapping="true" textAlign="Begin" textDirection="Inherit" visible="true" />
+								</header>
+								<footer />
+							</Column>
+							<Column width="150px" visible="true" hAlign="Left" vAlign="Top" minScreenWidth="Tablet" demandPopin="true" popinDisplay="Inline" mergeDuplicates="false">
+								<header>
+									<Text text="Ödenecek Tutar" width="auto" maxLines="1" wrapping="true" textAlign="Begin" textDirection="Inherit" visible="true" />
+								</header>
+								<footer />
+							</Column>
+							<Column width="100px" visible="true" hAlign="Left" vAlign="Top" minScreenWidth="Tablet" demandPopin="true" popinDisplay="Inline" mergeDuplicates="false">
+								<header>
+									<Text text="İl" width="auto" maxLines="1" wrapping="true" textAlign="Begin" textDirection="Inherit" visible="true" />
+								</header>
+								<footer />
+							</Column>
+							<Column width="150px" visible="true" hAlign="Left" vAlign="Top" minScreenWidth="Tablet" demandPopin="true" popinDisplay="Inline" mergeDuplicates="false">
+								<header>
+									<Text text="Masraf Sahibi Türü" width="auto" maxLines="1" wrapping="true" textAlign="Begin" textDirection="Inherit" visible="true" />
+								</header>
+								<footer />
+							</Column>
+							<Column width="150px" visible="true" hAlign="Left" vAlign="Top" minScreenWidth="Tablet" demandPopin="true" popinDisplay="Inline" mergeDuplicates="false">
+								<header>
+									<Text text="Masraf Yeri Kodu" width="auto" maxLines="1" wrapping="true" textAlign="Begin" textDirection="Inherit" visible="true" />
+								</header>
+								<footer />
+							</Column>
+							<Column width="150px" visible="true" hAlign="Left" vAlign="Top" minScreenWidth="Tablet" demandPopin="true" popinDisplay="Inline" mergeDuplicates="false">
+								<header>
+									<Text text="Gider Kalemi" width="auto" maxLines="1" wrapping="true" textAlign="Begin" textDirection="Inherit" visible="true" />
+								</header>
+								<footer />
+							</Column>
+							<Column width="150px" visible="true" hAlign="Left" vAlign="Top" minScreenWidth="Tablet" demandPopin="true" popinDisplay="Inline" mergeDuplicates="false">
+								<header>
+									<Text text="İç Sipariş Kodu" width="auto" maxLines="1" wrapping="true" textAlign="Begin" textDirection="Inherit" visible="true" />
+								</header>
+								<footer />
+							</Column>
+							<Column width="150px" visible="true" hAlign="Left" vAlign="Top" minScreenWidth="Tablet" demandPopin="true" popinDisplay="Inline" mergeDuplicates="false">
+								<header>
+									<Text text="İç Sipariş" width="auto" maxLines="1" wrapping="true" textAlign="Begin" textDirection="Inherit" visible="true" />
+								</header>
+								<footer />
+							</Column>
+							<Column width="100px" visible="true" hAlign="Left" vAlign="Top" minScreenWidth="Tablet" demandPopin="true" popinDisplay="Inline" mergeDuplicates="false">
+								<header>
+									<Text text="Kişi Sayısı" width="auto" maxLines="1" wrapping="true" textAlign="Begin" textDirection="Inherit" visible="true" />
+								</header>
+								<footer />
+							</Column>
+							<Column width="200px" visible="true" hAlign="Left" vAlign="Top" minScreenWidth="Tablet" demandPopin="true" popinDisplay="Inline" mergeDuplicates="false">
+								<header>
+									<Text text="Açıklama" width="auto" maxLines="1" wrapping="true" textAlign="Begin" textDirection="Inherit" visible="true" />
+								</header>
+								<footer />
+							</Column>
+						</columns>
+						<items>
+							<ColumnListItem type="Active">
+								<cells>
+									<Text text="{main>OdemeTuruTanim}" visible="true" width="auto" maxLines="1" wrapping="true" />
+									<Text text="{main>SaticiKodu}" visible="true" width="auto" maxLines="1" wrapping="true" />
+									<Text text="{main>BelgeTurTanim}" visible="true" width="auto" maxLines="1" wrapping="true" />
+									<Text text="{path: 'main>Bldat', formatter: '.formatter.dateFormat'}" visible="true" width="auto" maxLines="1" wrapping="true" />
+									<Text text="{main>Belgeno}" visible="true" width="auto" maxLines="1" wrapping="true" />
+									<!-- <Text text="{path: 'main>MasrafSaat', formatter: '.formatter.hourFormat'}" visible="true" width="auto" maxLines="1" wrapping="true" /> -->
+									<Text text="{main>Vknno}" visible="true" width="auto" maxLines="1" wrapping="true" />
+									<Text text="{main>OdemeSekliTanim}" visible="true" width="auto" maxLines="1" wrapping="true" />
+									<Text text="{path: 'main>Tutar', formatter: '.formatter.tutarFormat'}" visible="true" width="auto" maxLines="1" wrapping="true" />
+									<Text text="{main>Parabirimi}" visible="true" width="auto" maxLines="1" wrapping="true" />
+									<!-- <Text text="{path: 'main>Kurbilgi', formatter: '.formatter.tutarFormat'}" visible="true" width="auto" maxLines="1" wrapping="true" /> -->
+									<Text text="{main>KdvOrani}" visible="true" width="auto" maxLines="1" wrapping="true" />
+									<Text text="{path: 'main>KdvTutar', formatter: '.formatter.tutarFormat'}" visible="true" width="auto" maxLines="1" wrapping="true" />
+									<Text text="{path: 'main>OdenecekTutar', formatter: '.formatter.tutarFormat'}" visible="true" width="auto" maxLines="1" wrapping="true" />
+									<Text text="{main>IlBilgisi}" visible="true" width="auto" maxLines="1" wrapping="true" />
+									<Text text="{= ${main>MasrafSahibi} === '01' ? 'KENDİSİ' : 'BAŞKASI'}" visible="true" width="auto" maxLines="1" wrapping="true" />
+									<Text text="{main>MasrafYeri}" visible="true" width="auto" maxLines="1" wrapping="true" />
+									<Text text="{main>MasrafTuruTanim}" visible="true" width="auto" maxLines="3" wrapping="true" />
+									<Text text="{main>IcSiparis}" visible="true" width="auto" maxLines="1" wrapping="true" />
+									<Text text="{main>IcSiparisTanim}" visible="true" width="auto" maxLines="3" wrapping="true" />
+									<Text text="{main>KisiSayisi}" visible="true" width="auto" maxLines="1" wrapping="true" />
+									<Text text="{main>Aciklama}" visible="true" width="auto" maxLines="3" wrapping="true" />
+								</cells>
+							</ColumnListItem>
+						</items>
+					</Table>
+				</ScrollContainer>
+			</ScrollContainer>
+		</content>
+		<buttons>
+			<Button text="Kapat" type="Reject" icon="sap-icon://sys-cancel" iconDensityAware="false" press="onKapat" />
+		</buttons>
+	</Dialog>
+</core:FragmentDefinition>

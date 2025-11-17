@@ -1,0 +1,128 @@
+<mvc:View controllerName="com.golive.goexpenseonay.controller.Main"
+    xmlns:mvc="sap.ui.core.mvc" displayBlock="true"
+    xmlns="sap.m">
+    <App>
+        <pages>
+            <Page id="page" title="{i18n>title}">
+                <content>
+                    <OverflowToolbar visible="true">
+                        <Title text="" />
+                        <ToolbarSpacer />
+                        <Button icon="sap-icon://refresh" press="getApproveDatas" />
+                    </OverflowToolbar>
+                    <ScrollContainer height="900px" vertical="true" horizontal="true" focusable="true" visible="true">
+                        <Table noDataText="No data" class="noWrapTable" mode="MultiSelect" select="approveSelect" items="{main>/approveList}" showSeparators="All" growing="true" id="approverTable" growingThreshold="20" growingScrollToLoad="true" modeAnimationOn="false" sticky="ColumnHeaders" width="auto" visible="true">
+                            <columns>
+                                <Column width="auto" hAlign="Left" vAlign="Top" minScreenWidth="Tablet" demandPopin="true" popinDisplay="Inline" mergeDuplicates="false">
+                                    <header>
+                                        <Text text="Seyahat No" width="auto" maxLines="3" wrapping="true" textAlign="Begin" textDirection="Inherit" visible="true" />
+                                    </header>
+                                    <footer />
+                                </Column>
+                                <Column width="auto" hAlign="Left" vAlign="Top" minScreenWidth="Tablet" demandPopin="true" popinDisplay="Inline" mergeDuplicates="false">
+                                    <header>
+                                        <Text text="Avans No" width="auto" maxLines="3" wrapping="true" textAlign="Begin" textDirection="Inherit" visible="true" />
+                                    </header>
+                                    <footer />
+                                </Column>
+                                <Column width="auto" hAlign="Left" vAlign="Top" minScreenWidth="Tablet" demandPopin="true" popinDisplay="Inline" mergeDuplicates="false">
+                                    <header>
+                                        <Text text="Masraf No" width="auto" maxLines="3" wrapping="true" textAlign="Begin" textDirection="Inherit" visible="true" />
+                                    </header>
+                                    <footer />
+                                </Column>
+                                <Column width="auto" hAlign="Left" vAlign="Top" minScreenWidth="Tablet" demandPopin="true" popinDisplay="Inline" mergeDuplicates="false">
+                                    <header>
+                                        <Text text="Belge No" width="auto" maxLines="3" wrapping="true" textAlign="Begin" textDirection="Inherit" visible="true" />
+                                    </header>
+                                    <footer />
+                                </Column>
+                                <Column width="auto" hAlign="Left" vAlign="Top" minScreenWidth="Tablet" demandPopin="true" popinDisplay="Inline" mergeDuplicates="false">
+                                    <header>
+                                        <Text text="Belge Tarihi" width="auto" maxLines="1" wrapping="false" textAlign="Begin" textDirection="Inherit" visible="true" />
+                                    </header>
+                                    <footer />
+                                </Column>
+                                <Column width="auto" visible="true" hAlign="Left" vAlign="Top" minScreenWidth="Tablet" demandPopin="true" popinDisplay="Inline" mergeDuplicates="false">
+                                    <header>
+                                        <Text text="Masraf Sahibi" width="auto" maxLines="1" wrapping="false" textAlign="Begin" textDirection="Inherit" visible="true" />
+                                    </header>
+                                    <footer />
+                                </Column>
+                                <Column width="auto" visible="true" hAlign="Left" vAlign="Top" minScreenWidth="Tablet" demandPopin="true" popinDisplay="Inline" mergeDuplicates="false">
+                                    <header>
+                                        <Text text="Masraf Yeri Kodu" width="auto" maxLines="1" wrapping="false" textAlign="Begin" textDirection="Inherit" visible="true" />
+                                    </header>
+                                    <footer />
+                                </Column>
+                                <Column width="auto" visible="true" hAlign="Left" vAlign="Top" minScreenWidth="Tablet" demandPopin="true" popinDisplay="Inline" mergeDuplicates="false">
+                                    <header>
+                                        <Text text="Oluşturan" width="auto" maxLines="1" wrapping="false" textAlign="Begin" textDirection="Inherit" visible="true" />
+                                    </header>
+                                    <footer />
+                                </Column>
+                                <Column width="auto" visible="true" hAlign="Left" vAlign="Top" minScreenWidth="Tablet" demandPopin="true" popinDisplay="Inline" mergeDuplicates="false">
+                                    <header>
+                                        <Text text="Avans Tutarı" width="auto" maxLines="1" wrapping="false" textAlign="Begin" textDirection="Inherit" visible="true" />
+                                    </header>
+                                    <footer />
+                                </Column>
+                                <Column width="auto" visible="true" hAlign="Left" vAlign="Top" minScreenWidth="Tablet" demandPopin="true" popinDisplay="Inline" mergeDuplicates="false">
+                                    <header>
+                                        <Text text="Avans Bakiyesi" width="auto" maxLines="1" wrapping="false" textAlign="Begin" textDirection="Inherit" visible="true" />
+                                    </header>
+                                    <footer />
+                                </Column>
+                                <Column width="auto" visible="true" hAlign="Left" vAlign="Top" minScreenWidth="Tablet" demandPopin="true" popinDisplay="Inline" mergeDuplicates="false">
+                                    <header>
+                                        <Text text="Devreden Avans Tutarı" width="auto" maxLines="1" wrapping="false" textAlign="Begin" textDirection="Inherit" visible="true" />
+                                    </header>
+                                    <footer />
+                                </Column>
+                                <!-- <Column width="auto" visible="true" hAlign="Left" vAlign="Top" minScreenWidth="Tablet" demandPopin="true" popinDisplay="Inline" mergeDuplicates="false">
+                                    <header>
+                                        <Text text="Toplam Masraf Tutarı" width="auto" maxLines="1" wrapping="false" textAlign="Begin" textDirection="Inherit" visible="true" />
+                                    </header>
+                                    <footer />
+                                </Column> -->
+                                <Column width="auto" visible="true" hAlign="Left" vAlign="Top" minScreenWidth="Tablet" demandPopin="true" popinDisplay="Inline" mergeDuplicates="false">
+                                    <header>
+                                        <Text text="" width="auto" maxLines="1" wrapping="false" textAlign="Begin" textDirection="Inherit" visible="true" />
+                                    </header>
+                                    <footer />
+                                </Column>
+                            </columns>
+                            <items>
+                                <ColumnListItem type="Active">
+                                    <cells>
+                                        <Text text="{main>Seyid}" width="auto" maxLines="1" wrapping="true" visible="true" />
+                                        <Text text="{main>Avansid}" width="auto" maxLines="3" wrapping="true" visible="true" />
+                                        <Text text="{main>Masrafid}" width="auto" maxLines="1" wrapping="true" visible="true" />
+                                        <Text text="{main>Belgeno}" width="auto" maxLines="2" wrapping="true" visible="true" />
+                                        <Text text="{path: 'main>Bldat', formatter: '.formatter.dateFormat'}" width="auto" maxLines="2" wrapping="true" visible="true" />
+                                        <Text text="{path: 'main>MasrafSahibi', formatter: '.formatter.masrafSahibi'}" width="auto" maxLines="2" wrapping="true" visible="true" />
+                                        <Text text="{main>MasrafYeri}" width="auto" maxLines="2" wrapping="true" visible="true" />
+                                        <Text text="{main>Ernam}" width="auto" maxLines="2" wrapping="true" visible="true" />
+                                        <Text text="{main>AvansTutari}" width="auto" maxLines="2" wrapping="true" visible="true" />
+                                        <Text text="{main>KalanAvansTutari}" width="auto" maxLines="2" wrapping="true" visible="true" />
+                                        <Text text="{main>DevrAvansTutari}" width="auto" maxLines="2" wrapping="true" visible="true" />
+                                        <!-- <Text text="{path: 'main>ToplamTutar', formatter: '.formatter.tutarFormat'}" width="auto" maxLines="2" wrapping="true" visible="true" /> -->
+                                        <Link text="Detay Göster" width="auto" visible="true" maxLines="2" wrapping="true" press="getDetails" />
+                                    </cells>
+                                </ColumnListItem>
+                            </items>
+                        </Table>
+                    </ScrollContainer>
+                </content>
+                <footer>
+                    <OverflowToolbar>
+                        <ToolbarSpacer />
+                        <Button text="Onayla" icon="sap-icon://accept" type="Success" press="onOnay" visible="true" />
+                        <Button text="Reddet" icon="sap-icon://cancel" type="Negative" press="onNoteRed" visible="true" />
+                        <content />
+                    </OverflowToolbar>
+                </footer>
+            </Page>
+        </pages>
+    </App>
+</mvc:View>

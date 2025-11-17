@@ -1,0 +1,12 @@
+{
+  "base": "./webapp",
+  "conn_usestrictssl": false,
+  "conn_server": "http://10.36.64.6:8000/",
+  "conn_client": "100",
+  "conn_user": "c0000046",
+  "conn_password": "Golive2025!",
+  "abap_transport": "WSDK900194",
+  "abap_package": "ZGO_EXPENSE",
+  "abap_bsp": "ZGOEXPENSE_ONAY",
+  "abap_bsp_text": "GoExpense Onay Uygulaması"
+}
